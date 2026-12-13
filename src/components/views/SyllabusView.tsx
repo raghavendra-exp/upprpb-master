@@ -12,6 +12,7 @@ import { Breadcrumb } from '../common/Breadcrumb';
 import constableSyllabusRaw from '../../data/syllabus/constable-syllabus.json';
 import siSyllabusRaw from '../../data/syllabus/si-syllabus.json';
 import computerSyllabusRaw from '../../data/syllabus/computer-operator-syllabus.json';
+import jailWarderSyllabusRaw from '../../data/syllabus/jail-warder-syllabus.json';
 import ncertMappingRaw from '../../data/books/ncertMapping.json';
 
 interface SyllabusViewProps {
@@ -23,13 +24,14 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
   language,
   onNavigate
 }) => {
-  const [activeExam, setActiveExam] = useState<'constable' | 'si' | 'computer'>('constable');
+  const [activeExam, setActiveExam] = useState<'constable' | 'si' | 'computer' | 'jail-warder'>('si');
   const [searchFilter, setSearchFilter] = useState('');
 
   const syllabusMap = {
     constable: constableSyllabusRaw,
     si: siSyllabusRaw,
-    computer: computerSyllabusRaw
+    computer: computerSyllabusRaw,
+    'jail-warder': jailWarderSyllabusRaw
   };
 
   const currentSyllabus = syllabusMap[activeExam];
@@ -68,13 +70,26 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
         </div>
 
         {/* Post Switcher */}
-        <div className="flex bg-slate-950 p-1.5 rounded-2xl border border-slate-800 flex-shrink-0">
+        <div className="flex flex-wrap bg-slate-950 p-1.5 rounded-2xl border border-slate-800 flex-shrink-0 gap-1">
+          <button
+            onClick={() => {
+              setActiveExam('si');
+              setActiveSubjectId(siSyllabusRaw.subjects[0].id);
+            }}
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
+              activeExam === 'si' 
+                ? 'bg-blue-600 text-white shadow' 
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            {language === 'hi' ? 'दरोगा (SI 2026)' : 'SI (25/2026)'}
+          </button>
           <button
             onClick={() => {
               setActiveExam('constable');
               setActiveSubjectId(constableSyllabusRaw.subjects[0].id);
             }}
-            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
               activeExam === 'constable' 
                 ? 'bg-amber-500 text-slate-950 shadow' 
                 : 'text-slate-400 hover:text-white'
@@ -84,29 +99,29 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
           </button>
           <button
             onClick={() => {
-              setActiveExam('si');
-              setActiveSubjectId(siSyllabusRaw.subjects[0].id);
+              setActiveExam('jail-warder');
+              setActiveSubjectId(jailWarderSyllabusRaw.subjects[0].id);
             }}
-            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
-              activeExam === 'si' 
-                ? 'bg-blue-600 text-white shadow' 
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
+              activeExam === 'jail-warder' 
+                ? 'bg-orange-600 text-white shadow' 
                 : 'text-slate-400 hover:text-white'
             }`}
           >
-            {language === 'hi' ? 'दरोगा (SI)' : 'Sub-Inspector'}
+            {language === 'hi' ? 'जेल वार्डर' : 'Jail Warder'}
           </button>
           <button
             onClick={() => {
               setActiveExam('computer');
               setActiveSubjectId(computerSyllabusRaw.subjects[0].id);
             }}
-            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
+            className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
               activeExam === 'computer' 
                 ? 'bg-cyan-600 text-white shadow' 
                 : 'text-slate-400 hover:text-white'
             }`}
           >
-            {language === 'hi' ? 'कंप्यूटर' : 'Computer'}
+            {language === 'hi' ? 'कंप्यूटर ऑपरेटर' : 'Computer'}
           </button>
         </div>
       </div>

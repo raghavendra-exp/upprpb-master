@@ -1,75 +1,75 @@
 {
   "id": "UPPRPB-SI-2025",
   "postKey": "si",
-  "post": "Sub-Inspector (Civil Police) & Platoon Commander (PAC)",
-  "postHi": "उप-निरीक्षक (नागरिक पुलिस) एवं प्लाटून कमांडर (PAC)",
+  "post": "Sub-Inspector (Civil Police) & Equivalent 2025 Cycle",
+  "postHi": "उप-निरीक्षक (नागरिक पुलिस) एवं समकक्ष 2025 चक्र",
   "cycle": "2025-2026",
   "vacancies": 4543,
-  "status": "WRITTEN EXAM",
-  "currentStage": "Written Examination Preparation & CBT Scheduling",
-  "currentStageHi": "लिखित परीक्षा (सीबीटी) कार्यक्रम एवं तैयारी",
+  "status": "COMPLETED",
+  "currentStage": "Final Merit List & Marks Declared (July 14 & July 22, 2026)",
+  "currentStageHi": "अंतिम चयन परिणाम एवं अंक घोषित (14 व 22 जुलाई 2026) — पूर्ण",
   "officialSource": "https://uppbpb.gov.in/",
-  "notificationDate": "2025-08-14",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "notificationDate": "2025-08-12",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
       "id": "stage-notif",
-      "name": "Detailed Advertisement Released",
-      "nameHi": "विस्तृत विज्ञापन जारी",
+      "name": "Advt. 03/2025 Released",
+      "nameHi": "विज्ञापन 03/2025 जारी",
       "status": "completed",
-      "dateText": "Aug 2025",
+      "dateText": "Aug 12, 2025",
       "noticeUrl": "https://uppbpb.gov.in/"
     },
     {
       "id": "stage-app",
-      "name": "Online Application & OTR Form Submission",
+      "name": "Online Application & OTR",
       "nameHi": "ऑनलाइन आवेदन एवं ओटीआर",
       "status": "completed",
-      "dateText": "Sep 2025"
+      "dateText": "Aug–Sep 2025"
     },
     {
       "id": "stage-written",
-      "name": "Written Examination (Online CBT)",
+      "name": "Written Exam (Online CBT)",
       "nameHi": "लिखित परीक्षा (ऑनलाइन सीबीटी)",
-      "status": "current",
-      "dateText": "Nov 2026",
+      "status": "completed",
+      "dateText": "Mar 14–15, 2026",
       "noticeUrl": "https://uppbpb.gov.in/"
     },
     {
       "id": "stage-anskey",
-      "name": "Answer Key & Online Objections",
-      "nameHi": "उत्तर कुंजी एवं ऑनलाइन आपत्तियां",
-      "status": "upcoming",
-      "dateText": "Dec 2026"
+      "name": "Answer Key & Objections",
+      "nameHi": "उत्तर कुंजी एवं आपत्तियां",
+      "status": "completed",
+      "dateText": "Mar 23–26, 2026"
     },
     {
       "id": "stage-result",
-      "name": "Written Exam Normalized Result",
-      "nameHi": "लिखित परीक्षा का परिणाम",
-      "status": "upcoming",
-      "dateText": "Jan 2027"
+      "name": "Written Result (12,333 Qualified)",
+      "nameHi": "लिखित परीक्षा परिणाम",
+      "status": "completed",
+      "dateText": "May 7, 2026"
     },
     {
       "id": "stage-dvpst",
       "name": "Document Verification & PST",
-      "nameHi": "अभिलेख संवीक्षा एवं शारीरिक मानक परीक्षण (DV/PST)",
-      "status": "upcoming",
-      "dateText": "Feb 2027"
+      "nameHi": "अभिलेख संवीक्षा एवं PST",
+      "status": "completed",
+      "dateText": "Jun 15–17, 2026"
     },
     {
       "id": "stage-pet",
-      "name": "Physical Efficiency Test (PET - Running)",
+      "name": "Physical Efficiency Test (PET)",
       "nameHi": "शारीरिक दक्षता परीक्षा (दौड़)",
-      "status": "upcoming",
-      "dateText": "Mar 2027"
+      "status": "completed",
+      "dateText": "Jun 29–Jul 1, 2026"
     },
     {
       "id": "stage-final",
-      "name": "Final Merit List & Medical Examination",
-      "nameHi": "अंतिम चयन सूची एवं चिकित्सीय परीक्षण",
-      "status": "upcoming",
-      "dateText": "Apr 2027"
+      "name": "Final Selection List & Scorecards",
+      "nameHi": "अंतिम चयन सूची एवं स्कोरकार्ड",
+      "status": "completed",
+      "dateText": "Jul 14 & 22, 2026"
     }
   ],
   "eligibility": {
@@ -79,19 +79,17 @@
       "relaxation": "5 years relaxation for SC, ST, OBC and other categories as per UP Govt. rules",
       "relaxationHi": "उत्तर प्रदेश के अनुसूचित जाति, जनजाति व अन्य पिछड़ा वर्ग हेतु 5 वर्ष की छूट"
     },
-    "qualification": "Graduation Degree in any stream from a recognized University or any equivalent qualification recognized by the Government.",
-    "qualificationHi": "भारत में विधि द्वारा स्थापित किसी विश्वविद्यालय से स्नातक उपाधि या सरकार द्वारा उसके समकक्ष मान्यता प्राप्त कोई अर्हता।",
+    "qualification": "Graduation Degree in any stream from a recognized University or equivalent qualification.",
+    "qualificationHi": "भारत में विधि द्वारा स्थापित किसी विश्वविद्यालय से स्नातक उपाधि अथवा समकक्ष अर्हता।",
     "nationality": "Citizen of India",
     "maritalStatus": "Candidates having more than one living spouse are disqualified.",
     "specialRequirements": [
-      "DOEACC / NIELIT 'O' Level in Computer or higher",
-      "NCC 'B' Certificate",
-      "Minimum 2 years service in Territorial Army"
+      "4,242 SI Civil Police + Platoon Commander PAC / SSF / Female Battalion (Total 4,543)",
+      "DOEACC / NIELIT 'O' Level, NCC 'B' Certificate, or Territorial Army tie-breaker preference"
     ],
     "specialRequirementsHi": [
-      "DOEACC / NIELIT से कंप्यूटर में 'O' लेवल प्रमाण पत्र",
-      "एनसीसी का 'B' प्रमाण पत्र",
-      "प्रादेशिक सेना में न्यूनतम 2 वर्ष की सेवा"
+      "4,242 एसआई नागरिक पुलिस + पीएसी/एसएसएफ/महिला बटालियन (कुल 4,543 पद)",
+      "NIELIT 'O' लेवल, एनसीसी 'B' प्रमाण पत्र या प्रादेशिक सेना वरीयता"
     ]
   },
   "examPattern": {
@@ -101,8 +99,8 @@
     "durationMinutes": 120,
     "marksPerQuestion": 2.5,
     "negativeMarking": 0,
-    "qualifyingCriteria": "Mandatory 35% in each of the 4 sections AND 50% in aggregate (200/400 marks) to qualify for merit consideration",
-    "qualifyingCriteriaHi": "प्रत्येक विषय में न्यूनतम 35% अंक तथा कुल चारों विषयों में मिलाकर न्यूनतम 50% (200 अंक) प्राप्त करना अनिवार्य है।",
+    "qualifyingCriteria": "Mandatory 35% in each of the 4 sections AND 50% in aggregate (200/400 marks)",
+    "qualifyingCriteriaHi": "प्रत्येक विषय में न्यूनतम 35% अंक तथा कुल चारों विषयों में मिलाकर न्यूनतम 50% (200 अंक) अनिवार्य।",
     "sections": [
       {
         "id": "sec-hindi",
@@ -142,42 +140,25 @@
       "maleGenObcSc": "168 cm",
       "maleSt": "160 cm",
       "femaleGenObcSc": "152 cm",
-      "femaleSt": "147 cm",
-      "details": "Mandatory qualification in PST",
-      "detailsHi": "शारीरिक मानक परीक्षण में अनिवार्य अर्हता"
+      "femaleSt": "147 cm"
     },
     {
       "category": "PST",
       "title": "Chest (सीना) - Male only",
       "titleHi": "सीना (फुलाव सहित) - केवल पुरुष",
-      "maleGenObcSc": "79 cm (unexpanded) / 84 cm (expanded) - min 5 cm expansion",
-      "maleSt": "77 cm (unexpanded) / 82 cm (expanded) - min 5 cm expansion",
+      "maleGenObcSc": "79 cm / 84 cm",
+      "maleSt": "77 cm / 82 cm",
       "femaleGenObcSc": "Not Applicable",
-      "femaleSt": "Not Applicable",
-      "details": "Minimum 5 cm expansion is strictly mandatory",
-      "detailsHi": "न्यूनतम 5 सेमी का फुलाव अनिवार्य है"
-    },
-    {
-      "category": "PST",
-      "title": "Weight (वजन) - Female only",
-      "titleHi": "वजन - केवल महिला अभ्यर्थी",
-      "maleGenObcSc": "Not Applicable",
-      "maleSt": "Not Applicable",
-      "femaleGenObcSc": "Minimum 40 kg",
-      "femaleSt": "Minimum 40 kg",
-      "details": "Female candidates must weigh at least 40 kg",
-      "detailsHi": "महिला अभ्यर्थियों का न्यूनतम वजन 40 किग्रा होना अनिवार्य है"
+      "femaleSt": "Not Applicable"
     },
     {
       "category": "PET",
-      "title": "Running (दौड़) - Qualifying",
-      "titleHi": "दौड़ (शारीरिक दक्षता परीक्षा)",
-      "maleGenObcSc": "4.8 km in maximum 28 minutes",
-      "maleSt": "4.8 km in maximum 28 minutes",
-      "femaleGenObcSc": "2.4 km in maximum 16 minutes",
-      "femaleSt": "2.4 km in maximum 16 minutes",
-      "details": "RFID electronic timing on standard track. Strictly qualifying.",
-      "detailsHi": "आरएफआईडी टाइमिंग। केवल अर्हकारी, समय सीमा में पूरा करना आवश्यक।"
+      "title": "Running (दौड़)",
+      "titleHi": "दौड़ (PET)",
+      "maleGenObcSc": "4.8 km in 28 minutes",
+      "maleSt": "4.8 km in 28 minutes",
+      "femaleGenObcSc": "2.4 km in 16 minutes",
+      "femaleSt": "2.4 km in 16 minutes"
     }
   ],
   "links": {

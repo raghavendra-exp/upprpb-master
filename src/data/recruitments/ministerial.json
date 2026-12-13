@@ -1,56 +1,52 @@
 {
   "id": "UPPRPB-MINISTERIAL-2025",
   "postKey": "ministerial",
-  "post": "Police Sub-Inspector (Confidential) & Assistant Sub-Inspector (Clerk / Accounts)",
+  "post": "Police SI (Confidential) & ASI (Clerk / Accounts) — 921 Posts",
   "postHi": "पुलिस उप-निरीक्षक (गोपनीय) एवं सहायक उप-निरीक्षक (लिपिक / लेखा)",
-  "cycle": "2024-2025",
+  "cycle": "2023-2026 Cycle",
   "vacancies": 921,
-  "status": "WRITTEN EXAM",
-  "currentStage": "Written CBT Exam Preparation & Typing Guidelines",
-  "currentStageHi": "लिखित परीक्षा (सीबीटी) एवं टंकण / आशुलिपि मानक",
+  "status": "COMPLETED",
+  "currentStage": "Final Selection Result Declared on March 26, 2026",
+  "currentStageHi": "अंतिम चयन परिणाम 26 मार्च 2026 को घोषित (भर्ती प्रक्रिया पूर्ण)",
   "officialSource": "https://uppbpb.gov.in/",
   "notificationDate": "2023-12-28",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
       "id": "stage-notif",
-      "name": "Notification Announcement",
+      "name": "Advt. 4-1-3/2023 Released",
       "nameHi": "विज्ञप्ति जारी",
       "status": "completed",
       "dateText": "Dec 2023"
     },
     {
-      "id": "stage-app",
-      "name": "Application Window",
-      "nameHi": "ऑनलाइन आवेदन",
-      "status": "completed",
-      "dateText": "Jan-Feb 2024"
-    },
-    {
       "id": "stage-written",
       "name": "Written Exam (CBT)",
       "nameHi": "लिखित परीक्षा (सीबीटी)",
-      "status": "current",
-      "dateText": "Scheduled 2026"
+      "status": "completed",
+      "dateText": "Nov 2, 2025"
     },
     {
-      "id": "stage-dvpst",
-      "name": "DV & Physical Standard Test (PST)",
-      "nameHi": "दस्तावेज सत्यापन एवं शारीरिक मानक परीक्षण",
-      "status": "upcoming"
+      "id": "stage-result",
+      "name": "Written Exam Result",
+      "nameHi": "लिखित परीक्षा परिणाम",
+      "status": "completed",
+      "dateText": "Dec 10, 2025"
     },
     {
       "id": "stage-skill",
       "name": "Typing & Shorthand Test",
       "nameHi": "कंप्यूटर टंकण एवं आशुलिपि परीक्षा",
-      "status": "upcoming"
+      "status": "completed",
+      "dateText": "Feb 21–22, 2026"
     },
     {
       "id": "stage-final",
-      "name": "Final Merit & Medical",
-      "nameHi": "अंतिम चयन सूची",
-      "status": "upcoming"
+      "name": "Final Selection Result",
+      "nameHi": "अंतिम चयन परिणाम घोषित",
+      "status": "completed",
+      "dateText": "Mar 26, 2026"
     }
   ],
   "eligibility": {

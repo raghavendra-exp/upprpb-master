@@ -1,0 +1,185 @@
+{
+  "id": "UPPRPB-SI-2026",
+  "postKey": "si",
+  "post": "Sub-Inspector (Civil Police) & Platoon Commander (PAC / SSF) 2026",
+  "postHi": "उप-निरीक्षक (नागरिक पुलिस) एवं प्लाटून कमांडर (PAC / SSF) 2026",
+  "cycle": "2026-2027",
+  "vacancies": 1668,
+  "status": "APPLICATION OPEN",
+  "currentStage": "Online Application & OTR Open (Dec 5, 2026 – Jan 4, 2027)",
+  "currentStageHi": "ऑनलाइन आवेदन एवं ओटीआर प्रक्रिया सक्रिय (5 दिसम्बर 2026 – 4 जनवरी 2027)",
+  "officialSource": "https://uppbpb.gov.in/",
+  "notificationDate": "2026-12-04",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
+  "stages": [
+    {
+      "id": "stage-notif",
+      "name": "Advt. 25/2026 Released",
+      "nameHi": "विज्ञापन संख्या 25/2026 जारी",
+      "status": "completed",
+      "dateText": "Dec 4, 2026",
+      "noticeUrl": "https://uppbpb.gov.in/"
+    },
+    {
+      "id": "stage-app",
+      "name": "Online Application & OTR",
+      "nameHi": "ऑनलाइन आवेदन एवं ओटीआर",
+      "status": "current",
+      "dateText": "Dec 5 – Jan 4, 2027",
+      "noticeUrl": "https://uppbpb.gov.in/"
+    },
+    {
+      "id": "stage-correction",
+      "name": "Form Correction Window",
+      "nameHi": "आवेदन त्रुटि संशोधन तिथि",
+      "status": "upcoming",
+      "dateText": "Jan 7, 2027"
+    },
+    {
+      "id": "stage-written",
+      "name": "Written Exam (Offline OMR)",
+      "nameHi": "लिखित परीक्षा (ऑफलाइन ओएमआर)",
+      "status": "upcoming",
+      "dateText": "2027 (TBA)"
+    },
+    {
+      "id": "stage-anskey",
+      "name": "Answer Key & Objections",
+      "nameHi": "उत्तर कुंजी एवं आपत्तियां",
+      "status": "upcoming"
+    },
+    {
+      "id": "stage-dvpst",
+      "name": "DV & Physical Standard Test",
+      "nameHi": "अभिलेख संवीक्षा एवं PST",
+      "status": "upcoming"
+    },
+    {
+      "id": "stage-pet",
+      "name": "Physical Efficiency Test (PET)",
+      "nameHi": "शारीरिक दक्षता परीक्षा (दौड़)",
+      "status": "upcoming"
+    },
+    {
+      "id": "stage-final",
+      "name": "Final Selection & Medical",
+      "nameHi": "अंतिम चयन एवं चिकित्सा",
+      "status": "upcoming"
+    }
+  ],
+  "eligibility": {
+    "ageLimit": {
+      "min": 21,
+      "max": 28,
+      "relaxation": "Age as on July 1, 2026 (DOB 01/07/1998 – 01/07/2005). Relaxation for SC/ST/OBC of UP as per rules.",
+      "relaxationHi": "1 जुलाई 2026 को आयु 21–28 वर्ष (जन्म 01/07/1998 से 01/07/2005)। यूपी के आरक्षित वर्गों हेतु नियमानुसार छूट।"
+    },
+    "qualification": "Bachelor's Degree (Graduation) from a recognized University in India. Final year appearing students are not eligible.",
+    "qualificationHi": "भारत में विधि द्वारा स्थापित किसी विश्वविद्यालय से स्नातक उपाधि। अंतिम वर्ष में अध्ययनरत अभ्यर्थी पात्र नहीं हैं।",
+    "nationality": "Citizen of India",
+    "maritalStatus": "Candidates having more than one living spouse are disqualified.",
+    "specialRequirements": [
+      "Mandatory One Time Registration (OTR) on uppbpb.gov.in",
+      "Application Fee: ₹500 (Gen/OBC/EWS), ₹400 (SC/ST/Female)",
+      "Breakup: 115 SI Civil Police + 1,513 Platoon Commander (PAC/Armed) + 40 SI/PC (SSF)",
+      "Tie-breaker preference: DOEACC/NIELIT 'O' Level, NCC 'B' Certificate, or 2 yrs Territorial Army"
+    ],
+    "specialRequirementsHi": [
+      "uppbpb.gov.in पर अनिवार्य वन टाइम रजिस्ट्रेशन (OTR)",
+      "आवेदन शुल्क: ₹500 (सामान्य/OBC/EWS), ₹400 (SC/ST/महिला)",
+      "पद विवरण: 115 उप-निरीक्षक (नागरिक पुलिस) + 1,513 प्लाटून कमांडर (PAC/सशस्त्र) + 40 SSF",
+      "अधिमानी अर्हता: NIELIT 'O' लेवल, NCC 'B' प्रमाण पत्र या प्रादेशिक सेना में 2 वर्ष की सेवा"
+    ]
+  },
+  "examPattern": {
+    "mode": "Offline (OMR)",
+    "totalQuestions": 160,
+    "totalMarks": 400,
+    "durationMinutes": 120,
+    "marksPerQuestion": 2.5,
+    "negativeMarking": 0,
+    "qualifyingCriteria": "Minimum 35% marks in each of the 4 sections AND 50% aggregate (200/400) as per Advt. 25/2026 (No negative marking).",
+    "qualifyingCriteriaHi": "विज्ञापन 25/2026 अनुसार प्रत्येक विषय में न्यूनतम 35% अंक तथा कुल 50% (200/400) अनिवार्य (कोई नकारात्मक अंकन नहीं)।",
+    "sections": [
+      {
+        "id": "sec-hindi",
+        "name": "General Hindi",
+        "nameHi": "सामान्य हिन्दी",
+        "questions": 40,
+        "marks": 100
+      },
+      {
+        "id": "sec-law-gk",
+        "name": "Basic Law (BNS/BNSS/BSA), Constitution & GK",
+        "nameHi": "मूल विधि (BNS/BNSS/BSA) / संविधान / सामान्य ज्ञान",
+        "questions": 40,
+        "marks": 100
+      },
+      {
+        "id": "sec-maths",
+        "name": "Numerical & Mental Ability Test",
+        "nameHi": "संख्यात्मक एवं मानसिक योग्यता परीक्षा",
+        "questions": 40,
+        "marks": 100
+      },
+      {
+        "id": "sec-reasoning",
+        "name": "Mental Aptitude, IQ & Reasoning Test",
+        "nameHi": "मानसिक अभिरुचि / बुद्धिलब्धि / तार्किक परीक्षा",
+        "questions": 40,
+        "marks": 100
+      }
+    ]
+  },
+  "physical": [
+    {
+      "category": "PST",
+      "title": "Height (ऊंचाई)",
+      "titleHi": "ऊंचाई (Height)",
+      "maleGenObcSc": "168 cm",
+      "maleSt": "160 cm",
+      "femaleGenObcSc": "152 cm",
+      "femaleSt": "147 cm",
+      "details": "Mandatory qualification in DV/PST",
+      "detailsHi": "अभिलेख संवीक्षा व शारीरिक मानक परीक्षण में अनिवार्य"
+    },
+    {
+      "category": "PST",
+      "title": "Chest (सीना) - Male only",
+      "titleHi": "सीना (फुलाव सहित) - केवल पुरुष",
+      "maleGenObcSc": "79 cm (unexpanded) / 84 cm (expanded)",
+      "maleSt": "77 cm (unexpanded) / 82 cm (expanded)",
+      "femaleGenObcSc": "Not Applicable",
+      "femaleSt": "Not Applicable",
+      "details": "Minimum 5 cm expansion is mandatory",
+      "detailsHi": "न्यूनतम 5 सेमी का फुलाव अनिवार्य है"
+    },
+    {
+      "category": "PST",
+      "title": "Weight (वजन) - Female only",
+      "titleHi": "वजन - केवल महिला अभ्यर्थी",
+      "maleGenObcSc": "Not Applicable",
+      "maleSt": "Not Applicable",
+      "femaleGenObcSc": "Minimum 40 kg",
+      "femaleSt": "Minimum 40 kg"
+    },
+    {
+      "category": "PET",
+      "title": "Running (दौड़) - Qualifying",
+      "titleHi": "दौड़ (शारीरिक दक्षता परीक्षा)",
+      "maleGenObcSc": "4.8 km in maximum 28 minutes",
+      "maleSt": "4.8 km in maximum 28 minutes",
+      "femaleGenObcSc": "2.4 km in maximum 16 minutes",
+      "femaleSt": "2.4 km in maximum 16 minutes",
+      "details": "Strictly qualifying via RFID electronic timing.",
+      "detailsHi": "आरएफआईडी टाइमिंग। केवल अर्हकारी (Qualifying) चरण।"
+    }
+  ],
+  "links": {
+    "officialNotification": "https://uppbpb.gov.in/",
+    "applyUrl": "https://uppbpb.gov.in/",
+    "syllabusPdf": "https://uppbpb.gov.in/",
+    "otrUrl": "https://uppbpb.gov.in/"
+  }
+}

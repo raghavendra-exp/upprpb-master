@@ -3,15 +3,15 @@
   "postKey": "radio-police",
   "post": "Radio Police (Head Operator, Assistant Operator, Workshop Hand)",
   "postHi": "रेडियो पुलिस (प्रधान परिचालक, सहायक परिचालक, कर्मशाला कर्मचारी)",
-  "cycle": "2024-2025",
+  "cycle": "2022-2025 Cycle",
   "vacancies": 2430,
-  "status": "DV/PST",
-  "currentStage": "Document Verification, PST & PET Execution",
-  "currentStageHi": "अभिलेख संवीक्षा, शारीरिक मानक एवं दक्षता परीक्षा",
+  "status": "COMPLETED",
+  "currentStage": "Final Results Declared (Workshop & Asst. Operator Mar 2025 • Head Operator Jun 27, 2025)",
+  "currentStageHi": "अंतिम चयन परिणाम घोषित (कर्मशाला व सहायक परिचालक मार्च 2025 • प्रधान परिचालक 27 जून 2025)",
   "officialSource": "https://uppbpb.gov.in/",
   "notificationDate": "2022-01-06",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
       "id": "stage-notif",
@@ -25,7 +25,7 @@
       "name": "Online Written Examination (CBT)",
       "nameHi": "ऑनलाइन लिखित परीक्षा (सीबीटी)",
       "status": "completed",
-      "dateText": "Jan-Feb 2024"
+      "dateText": "Jan–Feb 2024"
     },
     {
       "id": "stage-anskey",
@@ -43,23 +43,17 @@
     },
     {
       "id": "stage-dvpst",
-      "name": "DV & Physical Standard Test",
-      "nameHi": "दस्तावेज सत्यापन एवं शारीरिक मानक परीक्षण",
-      "status": "current",
-      "dateText": "Ongoing"
-    },
-    {
-      "id": "stage-pet",
-      "name": "Physical Efficiency Test (Running)",
-      "nameHi": "शारीरिक दक्षता परीक्षा (दौड़)",
-      "status": "upcoming",
-      "dateText": "Following DV/PST"
+      "name": "DV, PST & PET Execution",
+      "nameHi": "डीवी, पीएसटी एवं दौड़ प्रक्रिया",
+      "status": "completed",
+      "dateText": "2025"
     },
     {
       "id": "stage-final",
-      "name": "Final Selection List",
-      "nameHi": "अंतिम चयन सूची",
-      "status": "upcoming"
+      "name": "Final Selection Lists Declared",
+      "nameHi": "अंतिम चयन सूची घोषित",
+      "status": "completed",
+      "dateText": "Mar – Jun 2025"
     }
   ],
   "eligibility": {
@@ -73,9 +67,11 @@
     "qualificationHi": "सहायक परिचालक: 10+2 (भौतिकी एवं गणित); प्रधान परिचालक: इलेक्ट्रॉनिक्स/दूरसंचार/सीएस में 3 वर्षीय डिप्लोमा; कर्मशाला: 10वीं + आईटीआई।",
     "nationality": "Citizen of India",
     "specialRequirements": [
+      "936 Head Operator + 1,374 Assistant Operator + 120 Workshop Staff (2,430 Total)",
       "Technical proficiency in basic electronics and communication laws"
     ],
     "specialRequirementsHi": [
+      "936 प्रधान परिचालक + 1,374 सहायक परिचालक + 120 कर्मशाला कर्मचारी (कुल 2,430 पद)",
       "बुनियादी इलेक्ट्रॉनिक्स, भौतिकी व संचार प्रणाली का तकनीकी ज्ञान"
     ]
   },

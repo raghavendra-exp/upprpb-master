@@ -22,6 +22,7 @@ import { FlashcardsView } from './components/views/FlashcardsView';
 import { ErrorsView } from './components/views/ErrorsView';
 import { RoadmapView } from './components/views/RoadmapView';
 import { NoticesView } from './components/views/NoticesView';
+import { CurrentAffairsView } from './components/views/CurrentAffairsView';
 
 import { 
   getStoredLanguage, 
@@ -128,6 +129,8 @@ export function App() {
         return <RoadmapView language={language} onNavigate={handleNavigate} />;
       case 'notices':
         return <NoticesView language={language} onNavigate={handleNavigate} />;
+      case 'current-affairs':
+        return <CurrentAffairsView language={language} onNavigate={handleNavigate} />;
       default:
         return <HomeView language={language} onNavigate={handleNavigate} />;
     }

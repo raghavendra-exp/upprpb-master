@@ -1,7 +1,7 @@
 {
-  "exam": "UP Police Sub-Inspector (Civil Police) & Platoon Commander (PAC)",
-  "examHi": "उत्तर प्रदेश पुलिस उप-निरीक्षक (नागरिक पुलिस) एवं प्लाटून कमांडर (PAC)",
-  "officialReference": "UPPRPB SI Recruitment Notification & Service Manual Rules",
+  "exam": "UP Police Sub-Inspector (Civil Police) & Platoon Commander (PAC / SSF)",
+  "examHi": "उत्तर प्रदेश पुलिस उप-निरीक्षक (नागरिक पुलिस) एवं प्लाटून कमांडर (PAC / SSF)",
+  "officialReference": "UPPRPB Advt. No. PRPB-B (SI Cadre)-25/2026 & Appendix-I Official Syllabus",
   "totalSections": 4,
   "totalMarks": 400,
   "subjects": [
@@ -46,6 +46,12 @@
               "name": "Hindi Literature, Eminent Poets, Authors & Prestigious Awards",
               "nameHi": "हिन्दी साहित्य का इतिहास, प्रमुख रचनाएं एवं ज्ञानपीठ/साहित्य अकादमी पुरस्कार",
               "importance": "high"
+            },
+            {
+              "id": "si-hin-comprehension",
+              "name": "Unseen Comprehension, Letter Writing (पत्र लेखन) & Precis (संक्षिप्तीकरण)",
+              "nameHi": "अपठित बोध, पत्र लेखन एवं संक्षिप्तीकरण",
+              "importance": "high"
             }
           ]
         }
@@ -65,24 +71,24 @@
           "topics": [
             {
               "id": "law-bns-ipc",
-              "name": "Criminal Law & Offences: Bharatiya Nyaya Sanhita (BNS) & IPC Historical Continuity",
-              "nameHi": "आपराधिक कानून: भारतीय न्याय संहिता (BNS) एवं भा.दं.सं. के प्रमुख अपराध व दंड",
+              "name": "Criminal Law (2026 Syllabus): Bharatiya Nyaya Sanhita (BNS), 2023 [Replacing IPC]",
+              "nameHi": "आपराधिक कानून (नवीन 2026 पाठ्यक्रम): भारतीय न्याय संहिता (BNS), 2023",
               "importance": "high",
-              "description": "General exceptions, right of private defence, murder, culpable homicide, sexual offences, theft, robbery, dacoity, cheating, cyber fraud."
+              "description": "General exceptions, right of private defence, offences against human body (murder, culpable homicide, hit-and-run), women & children, property offences, organized crime, cyber fraud."
             },
             {
-              "id": "law-bnss-crpc",
-              "name": "Criminal Procedure: BNSS & CrPC (FIR, Arrest, Search, Seizure & Remand)",
-              "nameHi": "आपराधिक प्रक्रिया संहिता (BNSS / CrPC): एफआईआर, बिना वारंट गिरफ्तारी, तलाशी, जब्ती व रिमांड",
+              "id": "law-bnss-bsa",
+              "name": "Criminal Procedure & Evidence: BNSS 2023 & Bharatiya Sakshya Adhiniyam (BSA), 2023",
+              "nameHi": "दंड प्रक्रिया एवं साक्ष्य विधि: BNSS 2023 एवं भारतीय साक्ष्य अधिनियम (BSA), 2023",
               "importance": "high",
-              "description": "Zero FIR, e-FIR, arrest guidelines under Section 35 BNSS, police remand rules."
+              "description": "Zero FIR, e-FIR (Sec 173 BNSS), arrest without warrant (Sec 35 BNSS), mandatory forensic visit >=7 yrs (Sec 176(3)), search/seizure videography, electronic evidence admissibility (Sec 63 BSA)."
             },
             {
               "id": "law-special-acts",
-              "name": "Special & Local Acts for Police Officers",
-              "nameHi": "पुलिस अधिकारियों से संबंधित विशेष अधिनियम",
+              "name": "Special, Regulatory & Constitutional Enforcement Acts",
+              "nameHi": "पुलिस अधिकारियों से संबंधित विशेष एवं विनियामक अधिनियम",
               "importance": "high",
-              "description": "POCSO Act 2012, SC/ST Prevention of Atrocities Act 1989, Motor Vehicles Amendment Act, Protection of Human Rights Act 1993, Information Technology Act 2000, Dowry Prohibition Act 1961, Domestic Violence Act 2005, Wildlife Protection Act 1972, Environmental Protection Act 1986, Right to Information Act 2005 (RTI)."
+              "description": "Women/Children/SC-ST Protection (POCSO, Dowry, Domestic Violence, SC/ST Act), IT Act 2000 & Cyber Crime, Prevention of Corruption Act, National Security Act (NSA), RTI Act 2005, Human Rights Act, PIL, Traffic Rules, Environment & Wildlife Protection, Land Reforms & Revenue Laws."
             }
           ]
         },

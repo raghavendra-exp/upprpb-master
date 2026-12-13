@@ -11,7 +11,8 @@ import {
 } from 'lucide-react';
 import { ViewType } from '../common/Sidebar';
 import { Breadcrumb } from '../common/Breadcrumb';
-import siDataRaw from '../../data/recruitments/si-2025.json';
+import siDataRaw from '../../data/recruitments/si-2026.json';
+import si2025DataRaw from '../../data/recruitments/si-2025.json';
 
 interface SubInspectorHubViewProps {
   language: 'hi' | 'en';
@@ -39,19 +40,24 @@ export const SubInspectorHubView: React.FC<SubInspectorHubViewProps> = ({
 
       {/* Top Hero Banner */}
       <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950/60 border border-blue-500/30 shadow-2xl space-y-4">
-        <div className="inline-flex items-center space-x-2 text-xs font-bold text-blue-400 bg-blue-500/10 border border-blue-500/20 px-3 py-1 rounded-full">
-          <Scale className="w-4 h-4" />
-          <span>{language === 'hi' ? 'उत्तर प्रदेश पुलिस उप-निरीक्षक (नागरिक पुलिस) एवं प्लाटून कमांडर' : 'UP Police Sub-Inspector (Civil Police) & Platoon Commander'}</span>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center space-x-2 text-xs font-bold text-blue-400 bg-blue-500/10 border border-blue-500/20 px-3 py-1 rounded-full">
+            <Scale className="w-4 h-4" />
+            <span>{language === 'hi' ? 'विज्ञापन 25/2026: उप-निरीक्षक (SI) एवं प्लाटून कमांडर' : 'Advt. 25/2026: UP Police Sub-Inspector (SI) & PAC/SSF'}</span>
+          </div>
+          <span className="inline-flex items-center text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-3 py-1 rounded-full animate-pulse">
+            {language === 'hi' ? 'आवेदन सक्रिय: 5 दिसम्बर 2026 – 4 जनवरी 2027' : 'APPLICATION OPEN: Dec 5, 2026 – Jan 4, 2027'}
+          </span>
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-white">
-          {language === 'hi' ? 'उप-निरीक्षक (दरोगा) संपूर्ण तैयारी मंच' : 'UP Police Sub-Inspector (SI) Master'}
+          {language === 'hi' ? 'उप-निरीक्षक (दरोगा 2026) संपूर्ण तैयारी मंच' : 'UP Police Sub-Inspector (SI 2026) Master'}
         </h1>
 
         <p className="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
           {language === 'hi'
-            ? '4,543 पदों हेतु मूल विधि (BNS/BNSS/BSA), संविधान, सामान्य हिन्दी, संख्यात्मक अभियोग्यता, तार्किक क्षमता, विषयवार 35% कटऑफ व शारीरिक दक्षता परीक्षण।'
-            : 'End-to-end preparation for UP Police Sub-Inspector direct recruitment: modernized criminal law transition (BNS/BNSS), Indian constitution, Hindi, maths, and timed CBT mocks.'}
+            ? `${data.vacancies.toLocaleString('en-IN')} नवीन पदों (115 सिविल SI + 1,513 PAC + 40 SSF) हेतु नवीनतम BNS / BNSS / BSA 2023 मूल विधि पाठ्यक्रम, संविधान, 160 OMR प्रश्न (${data.examPattern.totalMarks} अंक) तैयारी। (पूर्व ${si2025DataRaw.vacancies.toLocaleString('en-IN')} पद 2025 भर्ती 14 जुलाई 2026 को पूर्ण)।`
+            : `Updated for Advt. 25/2026 (${data.vacancies.toLocaleString('en-IN')} Posts: 115 SI Civil + 1,513 PAC + 40 SSF): BNS/BNSS/BSA 2023 Criminal Law transition, Indian Constitution, 160 OMR Qs (${data.examPattern.totalMarks} Marks), and full mocks. (Prev ${si2025DataRaw.vacancies.toLocaleString('en-IN')}-post 2025 cycle finalized July 2026).`}
         </p>
 
         {/* Sectional Cutoff Alert Banner */}
@@ -59,8 +65,8 @@ export const SubInspectorHubView: React.FC<SubInspectorHubViewProps> = ({
           <ShieldAlert className="w-5 h-5 flex-shrink-0" />
           <span>
             {language === 'hi'
-              ? 'अनिवार्य विषयवार कटऑफ: प्रत्येक विषय में न्यूनतम 35% (35/100 अंक) तथा कुल चारों विषयों में मिलाकर न्यूनतम 50% (200/400 अंक) प्राप्त करना अनिवार्य है।'
-              : 'Mandatory Cutoff Rule: Candidate must secure min 35% in each of the 4 sections AND 50% in aggregate (200/400 marks).'}
+              ? data.examPattern.qualifyingCriteriaHi
+              : data.examPattern.qualifyingCriteria}
           </span>
         </div>
 
@@ -71,7 +77,7 @@ export const SubInspectorHubView: React.FC<SubInspectorHubViewProps> = ({
             className="flex items-center space-x-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-4 py-2 rounded-xl transition shadow"
           >
             <Scale className="w-4 h-4" />
-            <span>{language === 'hi' ? 'मूल विधि: BNS / BNSS तुलना टूल' : 'Mool Vidhi (BNS/BNSS Converter)'}</span>
+            <span>{language === 'hi' ? 'मूल विधि: BNS / BNSS / BSA टूल' : 'Mool Vidhi (BNS/BNSS/BSA)'}</span>
           </button>
 
           <button
@@ -79,7 +85,15 @@ export const SubInspectorHubView: React.FC<SubInspectorHubViewProps> = ({
             className="flex items-center space-x-1.5 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs px-4 py-2 rounded-xl transition shadow"
           >
             <Clock className="w-4 h-4" />
-            <span>{language === 'hi' ? 'दरोगा सीबीटी मॉक टेस्ट (160 प्रश्न)' : 'Full 160-Q CBT Mock'}</span>
+            <span>{language === 'hi' ? `दरोगा मॉक टेस्ट (${data.examPattern.totalQuestions} प्रश्न)` : `Full ${data.examPattern.totalQuestions}-Q SI Mock`}</span>
+          </button>
+
+          <button
+            onClick={() => onNavigate('syllabus')}
+            className="flex items-center space-x-1.5 bg-slate-800 hover:bg-slate-700 text-sky-300 font-semibold text-xs px-4 py-2 rounded-xl border border-slate-700 transition"
+          >
+            <BookOpen className="w-4 h-4" />
+            <span>{language === 'hi' ? '25/2026 पाठ्यक्रम' : '25/2026 Syllabus'}</span>
           </button>
 
           <button

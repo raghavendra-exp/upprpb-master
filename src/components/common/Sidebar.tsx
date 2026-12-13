@@ -17,8 +17,12 @@ import {
   Sparkles,
   X,
   Sun,
-  Moon
+  Moon,
+  Newspaper
 } from 'lucide-react';
+import currentDataRaw from '../../data/recruitments/current.json';
+import constable2026DataRaw from '../../data/recruitments/constable-2026.json';
+import si2026DataRaw from '../../data/recruitments/si-2026.json';
 
 export type ViewType = 
   | 'home'
@@ -39,7 +43,8 @@ export type ViewType =
   | 'flashcards'
   | 'errors'
   | 'roadmap'
-  | 'notices';
+  | 'notices'
+  | 'current-affairs';
 
 interface SidebarProps {
   currentView: ViewType;
@@ -67,18 +72,19 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
   const navItems: { id: ViewType; labelEn: string; labelHi: string; icon: React.ReactNode; badge?: string | number; badgeColor?: string; group?: string }[] = [
     { id: 'home', labelEn: 'Dashboard', labelHi: 'डैशबोर्ड', icon: <Home className="w-4 h-4" /> },
-    { id: 'recruitments', labelEn: 'Recruitment Hub', labelHi: 'भर्ती केंद्र (Live)', icon: <Briefcase className="w-4 h-4" />, badge: '8 Posts', badgeColor: 'bg-emerald-500/20 text-emerald-400' },
+    { id: 'recruitments', labelEn: 'Recruitment Hub', labelHi: 'भर्ती केंद्र (Live)', icon: <Briefcase className="w-4 h-4" />, badge: `${currentDataRaw.activeRecruitments.length} Cycles`, badgeColor: 'bg-emerald-500/20 text-emerald-400' },
     
     // Core Recruitment Modules
-    { id: 'constable', labelEn: 'Constable Civil/PAC', labelHi: 'आरक्षी (कांस्टेबल)', icon: <CheckCircle2 className="w-4 h-4 text-amber-400" />, badge: '60,244', badgeColor: 'bg-amber-500/20 text-amber-300' },
-    { id: 'si', labelEn: 'Sub-Inspector (SI)', labelHi: 'उप-निरीक्षक (दरोगा)', icon: <Scale className="w-4 h-4 text-blue-400" />, badge: '4,543', badgeColor: 'bg-blue-500/20 text-blue-300' },
+    { id: 'si', labelEn: 'Sub-Inspector (SI 2026)', labelHi: 'उप-निरीक्षक (दरोगा 2026)', icon: <Scale className="w-4 h-4 text-emerald-400" />, badge: `${si2026DataRaw.vacancies.toLocaleString()} Open`, badgeColor: 'bg-emerald-600 text-white' },
+    { id: 'constable', labelEn: 'Constable (18/2026)', labelHi: 'आरक्षी (कांस्टेबल 2026)', icon: <CheckCircle2 className="w-4 h-4 text-amber-400" />, badge: `${constable2026DataRaw.vacancies.toLocaleString()} Open`, badgeColor: 'bg-emerald-600 text-white' },
     { id: 'computer', labelEn: 'Computer Operator', labelHi: 'कंप्यूटर ऑपरेटर', icon: <Keyboard className="w-4 h-4 text-cyan-400" /> },
     { id: 'radio', labelEn: 'Radio Police', labelHi: 'रेडियो पुलिस', icon: <Activity className="w-4 h-4 text-purple-400" /> },
     { id: 'ministerial', labelEn: 'ASI Ministerial (Clerk)', labelHi: 'एएसआई लिपिक संवर्ग', icon: <Briefcase className="w-4 h-4 text-rose-400" /> },
     
     // Learning & Syllabus
     { id: 'syllabus', labelEn: 'Official Syllabus', labelHi: 'आधिकारिक पाठ्यक्रम', icon: <BookOpen className="w-4 h-4 text-blue-400" /> },
-    { id: 'law', labelEn: 'Old Law ↔ New Law (BNS)', labelHi: 'नवीन आपराधिक कानून (BNS)', icon: <Scale className="w-4 h-4 text-emerald-400" />, badge: 'New', badgeColor: 'bg-emerald-600 text-white' },
+    { id: 'current-affairs', labelEn: 'Current Affairs (2026)', labelHi: 'समसामयिकी (2026)', icon: <Newspaper className="w-4 h-4 text-emerald-400" />, badge: 'Dec 26', badgeColor: 'bg-emerald-500/20 text-emerald-300' },
+    { id: 'law', labelEn: 'Old Law ↔ New Law (BNS)', labelHi: 'नवीन आपराधिक कानून (BNS)', icon: <Scale className="w-4 h-4 text-emerald-400" />, badge: 'BNS/BSA', badgeColor: 'bg-emerald-600 text-white' },
     { id: 'books', labelEn: 'Book Library & NCERT', labelHi: 'पुस्तकें एवं एनसीईआरटी', icon: <BookMarked className="w-4 h-4 text-yellow-400" /> },
     
     // Practice & Tests

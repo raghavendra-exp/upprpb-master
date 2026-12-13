@@ -4,40 +4,35 @@
   "post": "Jail Warder (कारागार वार्डर)",
   "postHi": "कारागार वार्डर (पुरुष एवं महिला)",
   "cycle": "2025-2026",
-  "vacancies": 2833,
-  "status": "UPCOMING",
-  "currentStage": "Upcoming Recruitment Notification & Service Manual Revision",
-  "currentStageHi": "आगामी विज्ञप्ति एवं अधियाचन प्रक्रिया",
+  "vacancies": 3835,
+  "status": "WRITTEN EXAM",
+  "currentStage": "Application Closed Jan 30, 2026 • Written Exam Date Awaited",
+  "currentStageHi": "आवेदन प्रक्रिया पूर्ण (30 जनवरी 2026) • लिखित परीक्षा तिथि की प्रतीक्षा",
   "officialSource": "https://uppbpb.gov.in/",
-  "notificationDate": "2025-10-01",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "notificationDate": "2025-12-31",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
-      "id": "stage-requisition",
-      "name": "Departmental Requisition Received",
-      "nameHi": "कारागार विभाग से अधियाचन प्राप्त",
-      "status": "completed",
-      "dateText": "2025"
-    },
-    {
       "id": "stage-notif",
-      "name": "Detailed Advertisement",
-      "nameHi": "विस्तृत विज्ञापन",
-      "status": "upcoming",
-      "dateText": "Late 2026"
+      "name": "Official Notification Released",
+      "nameHi": "विस्तृत विज्ञापन जारी",
+      "status": "completed",
+      "dateText": "Dec 31, 2025"
     },
     {
       "id": "stage-app",
       "name": "OTR & Online Application",
       "nameHi": "ओटीआर एवं ऑनलाइन आवेदन",
-      "status": "upcoming"
+      "status": "completed",
+      "dateText": "Dec 31 – Jan 30, 2026"
     },
     {
       "id": "stage-written",
       "name": "Written Examination (OMR)",
       "nameHi": "लिखित परीक्षा (ओएमआर)",
-      "status": "upcoming"
+      "status": "current",
+      "dateText": "Date TBA"
     },
     {
       "id": "stage-dvpst",

@@ -12,7 +12,8 @@ import {
 } from 'lucide-react';
 import { ViewType } from '../common/Sidebar';
 import { Breadcrumb } from '../common/Breadcrumb';
-import constableDataRaw from '../../data/recruitments/constable-2025.json';
+import constableDataRaw from '../../data/recruitments/constable-2026.json';
+import constable2025Raw from '../../data/recruitments/constable-2025.json';
 
 interface ConstableHubViewProps {
   language: 'hi' | 'en';
@@ -40,38 +41,43 @@ export const ConstableHubView: React.FC<ConstableHubViewProps> = ({
 
       {/* Top Hero Banner */}
       <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950/40 border border-amber-500/30 shadow-2xl space-y-4">
-        <div className="inline-flex items-center space-x-2 text-xs font-bold text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
-          <CheckCircle2 className="w-4 h-4" />
-          <span>{language === 'hi' ? 'उत्तर प्रदेश पुलिस आरक्षी नागरिक पुलिस एवं पीएसी' : 'UP Police Constable Civil Police & PAC Master Hub'}</span>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center space-x-2 text-xs font-bold text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+            <CheckCircle2 className="w-4 h-4" />
+            <span>{language === 'hi' ? 'विज्ञापन 18/2026: आरक्षी नागरिक पुलिस एवं विशेष सुरक्षा बल (SSF)' : 'Advt. 18/2026: UP Police Constable Civil & SSF Hub'}</span>
+          </div>
+          <span className="inline-flex items-center text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-3 py-1 rounded-full animate-pulse">
+            {language === 'hi' ? 'आवेदन सक्रिय: 11 दिसम्बर 2026 – 10 जनवरी 2027' : 'APPLICATION OPEN: Dec 11, 2026 – Jan 10, 2027'}
+          </span>
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-white">
-          {language === 'hi' ? 'आरक्षी (Constable) भर्ती संपूर्ण तैयारी मंच' : 'UP Police Constable Preparation Hub'}
+          {language === 'hi' ? 'आरक्षी (Constable 2026) भर्ती संपूर्ण तैयारी मंच' : 'UP Police Constable 2026 Preparation Hub'}
         </h1>
 
         <p className="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
           {language === 'hi'
-            ? '60,244 पदों हेतु पाठ्यक्रम, परीक्षा पैटर्न, शारीरिक मानक, 4.8 किमी दौड़ तैयारी, विगत वर्षों के हल प्रश्नपत्र व फुल मॉक टेस्ट।'
-            : 'Complete preparation ecosystem for UP Police Constable Civil Police & PAC posts: official syllabus, -0.5 negative marking engine, physical PET running tracker, and verified PYQs.'}
+            ? `विज्ञापन 18/2026 के ${data.vacancies.toLocaleString('en-IN')} नवीन पदों (2,060 नागरिक पुलिस + 894 SSF) हेतु संपूर्ण पाठ्यक्रम, शारीरिक मानक व मॉक टेस्ट। (पूर्ववर्ती 07/2025 भर्ती के ${constable2025Raw.vacancies.toLocaleString('en-IN')} पदों का प्रसामान्यीकृत स्कोरकार्ड लिंक 15 दिसम्बर तक सक्रिय)।`
+            : `Updated for Advt. 18/2026 (${data.vacancies.toLocaleString('en-IN')} Posts: 2,060 Civil Police + 894 SSF): official 150-Q OMR syllabus, PET running tracker & verified PYQs. (Prev 07/2025 ${constable2025Raw.vacancies.toLocaleString('en-IN')}-post Normalized Marks link live till Dec 15).`}
         </p>
 
         {/* Quick Parameters Badges */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 text-xs">
           <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-300">
-            <span className="text-[10px] text-slate-400 block">Total Vacancies</span>
-            <span className="text-base font-bold text-amber-400 font-mono">60,244 Posts</span>
+            <span className="text-[10px] text-slate-400 block">New Advt. 18/2026 Vacancies</span>
+            <span className="text-base font-bold text-amber-400 font-mono">{data.vacancies.toLocaleString('en-IN')} Posts</span>
           </div>
           <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-300">
-            <span className="text-[10px] text-slate-400 block">Written Questions</span>
-            <span className="text-base font-bold text-white font-mono">150 Qs / 300 Marks</span>
+            <span className="text-[10px] text-slate-400 block">Written Exam (OMR)</span>
+            <span className="text-base font-bold text-white font-mono">{data.examPattern.totalQuestions} Qs / {data.examPattern.totalMarks} Marks</span>
           </div>
           <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-300">
-            <span className="text-[10px] text-slate-400 block">Negative Marking</span>
-            <span className="text-base font-bold text-rose-400 font-mono">-0.5 Marks / Wrong</span>
+            <span className="text-[10px] text-slate-400 block">Application Window</span>
+            <span className="text-xs sm:text-sm font-bold text-emerald-400 font-mono">Dec 11 – Jan 10, 2027</span>
           </div>
           <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-300">
-            <span className="text-[10px] text-slate-400 block">PET Running Standard</span>
-            <span className="text-base font-bold text-emerald-400 font-mono">Male 4.8km / Fem 2.4km</span>
+            <span className="text-[10px] text-slate-400 block">Verified Date</span>
+            <span className="text-sm font-bold text-sky-400 font-mono">{data.lastVerified}</span>
           </div>
         </div>
 

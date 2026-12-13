@@ -1,0 +1,127 @@
+{
+  "exam": "UP Police Jail Warder (3,835 Posts Direct Recruitment)",
+  "examHi": "उत्तर प्रदेश पुलिस कारागार वार्डर (3,835 पद सीधी भर्ती)",
+  "officialReference": "UPPRPB Jail Warder Recruitment Notification & Appendix Syllabus",
+  "totalSections": 4,
+  "totalMarks": 300,
+  "subjects": [
+    {
+      "id": "jw-gk",
+      "name": "General Knowledge",
+      "nameHi": "सामान्य ज्ञान एवं समसामयिकी",
+      "marksWeightage": 75,
+      "questionCount": 38,
+      "chapters": [
+        {
+          "id": "jw-gk-india-up",
+          "name": "History, Polity, Science, Economy & UP Special",
+          "nameHi": "भारत का इतिहास, संविधान, विज्ञान, अर्थव्यवस्था एवं उत्तर प्रदेश विशेष",
+          "topics": [
+            {
+              "id": "jw-gk-core",
+              "name": "Indian History, National Movement, Constitution, Geography & General Science",
+              "nameHi": "भारतीय इतिहास, राष्ट्रीय आंदोलन, संविधान, भूगोल एवं सामान्य विज्ञान",
+              "importance": "high"
+            },
+            {
+              "id": "jw-gk-up",
+              "name": "UP Education, Culture, Social Customs, Prison & Police Administration",
+              "nameHi": "उत्तर प्रदेश की शिक्षा, संस्कृति, सामाजिक प्रथाएं, कारागार एवं पुलिस प्रशासन",
+              "importance": "high"
+            },
+            {
+              "id": "jw-gk-modern",
+              "name": "GST, Cyber Crime, Social Media Communication, Human Rights & Internal Security",
+              "nameHi": "जीएसटी, साइबर अपराध, सोशल मीडिया संचार, मानवाधिकार एवं आंतरिक सुरक्षा",
+              "importance": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jw-hindi",
+      "name": "General Hindi",
+      "nameHi": "सामान्य हिन्दी",
+      "marksWeightage": 75,
+      "questionCount": 37,
+      "chapters": [
+        {
+          "id": "jw-hin-core",
+          "name": "Grammar, Vocabulary, Poetics & Literature",
+          "nameHi": "हिन्दी व्याकरण, शब्दावली, रस-छन्द-अलंकार एवं साहित्य",
+          "topics": [
+            {
+              "id": "jw-hin-grammar",
+              "name": "Varnamala, Tatsam-Tadbhav, Sandhi, Samas, Karak, Kaal, Vachya & Sentence Correction",
+              "nameHi": "वर्णमाला, तत्सम-तद्भव, सन्धि, समास, कारक, काल, वाच्य एवं वाक्य शुद्धि",
+              "importance": "high"
+            },
+            {
+              "id": "jw-hin-lit",
+              "name": "Ras-Chhand-Alankar, Unseen Comprehension, Eminent Authors & Hindi Awards",
+              "nameHi": "रस-छन्द-अलंकार, अपठित बोध, प्रसिद्ध रचनाएं एवं साहित्य पुरस्कार",
+              "importance": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jw-maths",
+      "name": "Numerical & Mental Ability",
+      "nameHi": "संख्यात्मक एवं मानसिक योग्यता",
+      "marksWeightage": 75,
+      "questionCount": 38,
+      "chapters": [
+        {
+          "id": "jw-math-core",
+          "name": "Quantitative Arithmetic & Mental Ability",
+          "nameHi": "अंकगणित एवं मानसिक योग्यता",
+          "topics": [
+            {
+              "id": "jw-math-arith",
+              "name": "Number System, HCF/LCM, Percentage, Profit-Loss, SI/CI, Ratio, Time-Work-Distance, Mensuration",
+              "nameHi": "संख्या पद्धति, ल.स.-म.स., प्रतिशत, लाभ-हानि, ब्याज, अनुपात, समय-कार्य-दूरी एवं क्षेत्रमिति",
+              "importance": "high"
+            },
+            {
+              "id": "jw-math-mental",
+              "name": "Logical Diagrams, Symbol Relationship, Word Formation, Letter/Number Series & DI",
+              "nameHi": "तार्किक आरेख, संकेत-संबंध, शब्द रचना, श्रृंखला एवं डेटा व्याख्या",
+              "importance": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jw-reasoning",
+      "name": "Mental Aptitude, IQ & Reasoning",
+      "nameHi": "मानसिक अभिरुचि, बुद्धिलब्धि एवं तार्किक परीक्षा",
+      "marksWeightage": 75,
+      "questionCount": 37,
+      "chapters": [
+        {
+          "id": "jw-reas-core",
+          "name": "Police/Prison Aptitude, IQ & Logical Reasoning",
+          "nameHi": "पुलिस/कारागार अभिरुचि, बुद्धिलब्धि एवं तार्किक क्षमता",
+          "topics": [
+            {
+              "id": "jw-reas-apt",
+              "name": "Public Interest, Law & Order, Rule of Law, Crime Control, Gender & Minority Sensitivity",
+              "nameHi": "जनहित, कानून एवं व्यवस्था, विधि का शासन, अपराध नियंत्रण एवं संवेदनशीलता",
+              "importance": "high"
+            },
+            {
+              "id": "jw-reas-iq",
+              "name": "Coding-Decoding, Blood Relations, Direction Sense, Analogies, Venn Diagrams & Non-Verbal Figures",
+              "nameHi": "कोडिंग-डिकोडिंग, रक्त संबंध, दिशा ज्ञान, सादृश्यता, वेन आरेख एवं अभाषिक तर्क",
+              "importance": "high"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

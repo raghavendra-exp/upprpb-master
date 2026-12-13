@@ -106,4 +106,31 @@ books.forEach(b => {
 });
 console.log(`✓ Book Library & legal attribution verified.`);
 
+// 4. Validate Recruitment JSONs & Current Affairs
+const recruitmentsDir = path.join(__dirname, '..', 'src', 'data', 'recruitments');
+const currentData = JSON.parse(fs.readFileSync(currentPath, 'utf8'));
+if (!currentData.board || !Array.isArray(currentData.topNotices) || currentData.topNotices.length === 0) {
+  console.error('Invalid current.json structure!');
+  process.exit(1);
+}
+const recFiles = fs.readdirSync(recruitmentsDir).filter(f => f.endsWith('.json') && f !== 'current.json');
+recFiles.forEach(file => {
+  const rec = JSON.parse(fs.readFileSync(path.join(recruitmentsDir, file), 'utf8'));
+  if (!rec.id || !rec.post || !rec.status || !rec.examPattern || !Array.isArray(rec.stages)) {
+    console.error(`Invalid recruitment schema in ${file}`);
+    process.exit(1);
+  }
+});
+console.log(`✓ Verified ${recFiles.length} recruitment cycles & current.json (${currentData.topNotices.length} live notices).`);
+
+const caPath = path.join(__dirname, '..', 'src', 'data', 'currentAffairs', 'currentAffairs.json');
+const caItems = JSON.parse(fs.readFileSync(caPath, 'utf8'));
+caItems.forEach(item => {
+  if (!item.id || !item.headline || !item.headlineHi || !Array.isArray(item.mcqs)) {
+    console.error(`Invalid current affairs entry: ${item.id}`);
+    process.exit(1);
+  }
+});
+console.log(`✓ Verified ${caItems.length} Current Affairs items.`);
+
 console.log('--- ALL CONTENT VALIDATION CHECKS PASSED SUCCESSFULLY ---');

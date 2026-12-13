@@ -49,13 +49,15 @@ export const SearchModal: React.FC<SearchModalProps> = ({
       data?: any;
     }[] = [];
 
-    // Search Recruitments
+    // Search Recruitments & Sections
     const recruitments = [
-      { name: 'Constable Civil Police & PAC', nameHi: 'आरक्षी नागरिक पुलिस एवं पीएसी', view: 'constable' as ViewType },
-      { name: 'Sub-Inspector (SI)', nameHi: 'उप-निरीक्षक (दरोगा)', view: 'si' as ViewType },
-      { name: 'Computer Operator Grade-A', nameHi: 'कंप्यूटर ऑपरेटर ग्रेड-ए', view: 'computer' as ViewType },
+      { name: 'Sub-Inspector (SI 2026 Advt 25/2026 - 1668 Posts)', nameHi: 'उप-निरीक्षक (दरोगा 2026 विज्ञापन 25/2026)', view: 'si' as ViewType },
+      { name: 'Constable Civil Police & PAC (32679 / 60244)', nameHi: 'आरक्षी नागरिक पुलिस एवं पीएसी', view: 'constable' as ViewType },
+      { name: 'Jail Warder (3835 Posts)', nameHi: 'कारागार वार्डर (3835 पद)', view: 'recruitments' as ViewType },
+      { name: 'Computer Operator Grade-A (1352 Posts)', nameHi: 'कंप्यूटर ऑपरेटर ग्रेड-ए', view: 'computer' as ViewType },
       { name: 'Radio Police (Head / Assistant Operator)', nameHi: 'रेडियो पुलिस', view: 'radio' as ViewType },
-      { name: 'ASI Ministerial (Clerk / Accounts)', nameHi: 'एएसआई लिपिक संवर्ग', view: 'ministerial' as ViewType }
+      { name: 'ASI Ministerial (Clerk / Accounts)', nameHi: 'एएसआई लिपिक संवर्ग', view: 'ministerial' as ViewType },
+      { name: 'Current Affairs & UP Police Bulletin 2026', nameHi: 'समसामयिकी एवं उ.प्र. करंट अफेयर्स 2026', view: 'current-affairs' as ViewType }
     ];
 
     recruitments.forEach(r => {

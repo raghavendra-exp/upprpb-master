@@ -19,9 +19,9 @@
   },
   {
     "id": "mock-si-01",
-    "title": "UP Police Sub-Inspector (SI) CBT Full Mock Test 1",
-    "titleHi": "उत्तर प्रदेश पुलिस उप-निरीक्षक (दरोगा) सीबीटी फुल मॉक टेस्ट 1",
-    "post": "Sub-Inspector (Civil Police)",
+    "title": "UP Police Sub-Inspector (SI 2026 Advt 25/2026) Full Mock Test 1",
+    "titleHi": "उत्तर प्रदेश पुलिस उप-निरीक्षक (दरोगा 2026 विज्ञापन 25/2026) फुल मॉक टेस्ट 1",
+    "post": "Sub-Inspector (Civil Police / PAC / SSF)",
     "totalQuestions": 160,
     "totalMarks": 400,
     "durationMinutes": 120,
@@ -29,11 +29,11 @@
     "negativeMarking": 0,
     "sections": [
       { "id": "sec-hindi", "name": "General Hindi", "nameHi": "सामान्य हिन्दी", "questions": 40, "marks": 100 },
-      { "id": "sec-law-gk", "name": "Basic Law (BNS/BNSS) & Constitution", "nameHi": "मूल विधि / संविधान / सामान्य ज्ञान", "questions": 40, "marks": 100 },
-      { "id": "sec-maths", "name": "Numerical Ability Test", "nameHi": "संख्यात्मक एवं मानसिक योग्यता परीक्षा", "questions": 40, "marks": 100 },
+      { "id": "sec-law-gk", "name": "Basic Law (BNS/BNSS/BSA) & Constitution", "nameHi": "मूल विधि (BNS/BNSS/BSA) / संविधान / सामान्य ज्ञान", "questions": 40, "marks": 100 },
+      { "id": "sec-maths", "name": "Numerical & Mental Ability Test", "nameHi": "संख्यात्मक एवं मानसिक योग्यता परीक्षा", "questions": 40, "marks": 100 },
       { "id": "sec-reasoning", "name": "Reasoning & IQ Test", "nameHi": "तार्किक परीक्षा एवं बुद्धिलब्धि", "questions": 40, "marks": 100 }
     ],
-    "qualifyingNote": "Strict Sectional Cutoff: Minimum 35% (35/100 marks) in each of the 4 sections, AND Minimum 50% (200/400 marks) in aggregate."
+    "qualifyingNote": "Advt. 25/2026 OMR Pattern: Minimum 35% (35/100 marks) in each of the 4 sections, AND Minimum 50% (200/400 marks) in aggregate (No negative marking)."
   },
   {
     "id": "mock-computer-01",

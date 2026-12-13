@@ -1,38 +1,38 @@
 {
   "id": "UPPRPB-COMPUTER-OPERATOR-2025",
   "postKey": "computer-operator",
-  "post": "Computer Operator Grade-A & Programmer Grade-2",
-  "postHi": "कंप्यूटर ऑपरेटर ग्रेड-ए एवं प्रोग्रामर ग्रेड-2",
-  "cycle": "2024-2025",
-  "vacancies": 985,
+  "post": "Computer Operator Grade-A (Advt. 21/2025)",
+  "postHi": "कंप्यूटर ऑपरेटर ग्रेड-ए (विज्ञापन 21/2025)",
+  "cycle": "2025-2026",
+  "vacancies": 1352,
   "status": "WRITTEN EXAM",
-  "currentStage": "Written Examination (CBT) & Typing Test Schedule",
-  "currentStageHi": "लिखित परीक्षा (सीबीटी) एवं टंकण परीक्षा की तिथि",
+  "currentStage": "Written CBT & Typing Test Scheduling (Prev 930-Post 2023 Final Result Out Feb 2026)",
+  "currentStageHi": "लिखित परीक्षा (सीबीटी) तिथि प्रतीक्षित (पूर्व 930 पदों का अंतिम परिणाम 7 फरवरी 2026 को घोषित)",
   "officialSource": "https://uppbpb.gov.in/",
-  "notificationDate": "2024-01-07",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "notificationDate": "2025-12-16",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
       "id": "stage-notif",
-      "name": "Official Notification",
-      "nameHi": "विज्ञप्ति जारी",
+      "name": "Advt. 21/2025 Notification",
+      "nameHi": "विज्ञापन 21/2025 जारी",
       "status": "completed",
-      "dateText": "Jan 2024"
+      "dateText": "Dec 16, 2025"
     },
     {
       "id": "stage-app",
-      "name": "Application Window",
-      "nameHi": "ऑनलाइन आवेदन",
+      "name": "Online Application & OTR",
+      "nameHi": "ऑनलाइन आवेदन एवं ओटीआर",
       "status": "completed",
-      "dateText": "Jan-Feb 2024"
+      "dateText": "Dec 16 – Jan 15, 2026"
     },
     {
       "id": "stage-written",
       "name": "Written Exam (CBT)",
       "nameHi": "लिखित परीक्षा (ऑनलाइन)",
       "status": "current",
-      "dateText": "Upcoming 2026"
+      "dateText": "Awaited (Notice Board)"
     },
     {
       "id": "stage-typing",
@@ -66,11 +66,13 @@
     "nationality": "Citizen of India",
     "specialRequirements": [
       "Hindi Typing speed min 25 wpm (Unicode Inscript keyboard)",
-      "English Typing speed min 30 wpm with minimum 85% accuracy"
+      "English Typing speed min 30 wpm with minimum 85% accuracy",
+      "Previous 2023 Cycle (930 Posts): Final Selection List declared Feb 7, 2026 on uppbpb.gov.in"
     ],
     "specialRequirementsHi": [
       "हिन्दी टंकण गति न्यूनतम 25 शब्द प्रति मिनट (यूनिकोड इनस्क्रिप्ट)",
-      "अंग्रेजी टंकण गति न्यूनतम 30 शब्द प्रति मिनट, न्यूनतम 85% शुद्धता"
+      "अंग्रेजी टंकण गति न्यूनतम 30 शब्द प्रति मिनट, न्यूनतम 85% शुद्धता",
+      "पूर्व 2023 चक्र (930 पद): अंतिम चयन परिणाम 7 फरवरी 2026 को घोषित हो चुका है"
     ]
   },
   "examPattern": {

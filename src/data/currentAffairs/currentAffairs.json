@@ -1,11 +1,175 @@
 [
   {
+    "id": "ca-up-2026-12",
+    "date": "2026-12-04",
+    "category": "Police & Security",
+    "headline": "UPPRPB Notifies 1,668 Sub-Inspector (SI) Vacancies under Advt. 25/2026 with Full BNS/BNSS/BSA 2023 Syllabus",
+    "headlineHi": "UPPRPB ने विज्ञापन 25/2026 के तहत 1,668 उप-निरीक्षक (SI) पदों की नई भर्ती एवं नवीन BNS/BNSS/BSA पाठ्यक्रम जारी किया",
+    "summary": "The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) issued Advertisement No. PRPB-B (SI Cadre)-25/2026 on December 4, 2026 for 1,668 direct recruitment vacancies spanning Sub-Inspector Civil Police (115), Platoon Commander PAC / Armed Police (1,513), and SI/Platoon Commander Special Security Force (40). Online applications and mandatory One Time Registration (OTR) remain open from December 5, 2026 through January 4, 2027. Crucially, the updated Appendix-I Mool Vidhi syllabus fully incorporates Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS), and Bharatiya Sakshya Adhiniyam (BSA) 2023.",
+    "summaryHi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने 4 दिसम्बर 2026 को विज्ञापन संख्या PRPB-B (उपनिरीक्षक संवर्ग)-25/2026 जारी कर 1,668 पदों पर सीधी भर्ती आमंत्रित की है। इसमें 115 उपनिरीक्षक नागरिक पुलिस, 1,513 प्लाटून कमांडर (PAC/सशस्त्र पुलिस) व 40 एसएसएफ पद शामिल हैं। आवेदन 5 दिसम्बर 2026 से 4 जनवरी 2027 तक चलेंगे। नवीन पाठ्यक्रम में BNS, BNSS व BSA 2023 पूर्णतः सम्मिलित हैं।",
+    "keyFacts": [
+      "Advt. No. PRPB-B (SI Cadre)-25/2026: 1,668 total posts (115 SI Civil + 1,513 PAC Platoon Commander + 40 SSF)",
+      "Application Dates: Dec 5, 2026 to Jan 4, 2027 (Correction Date: Jan 7, 2027)",
+      "Mandatory OTR (One Time Registration) on uppbpb.gov.in required prior to applying",
+      "Written Exam: 160 OMR Questions, 400 Marks, 35% sectional & 50% aggregate qualifying criteria"
+    ],
+    "keyFactsHi": [
+      "विज्ञापन संख्या 25/2026: कुल 1,668 पद (115 सिविल SI + 1,513 PAC प्लाटून कमांडर + 40 SSF)",
+      "आवेदन तिथि: 5 दिसम्बर 2026 से 4 जनवरी 2027 (संशोधन: 7 जनवरी 2027)",
+      "आवेदन से पूर्व uppbpb.gov.in पर वन टाइम रजिस्ट्रेशन (OTR) अनिवार्य",
+      "परीक्षा पैटर्न: 160 ओएमआर प्रश्न, 400 अंक, प्रत्येक विषय में 35% व कुल 50% अंक अनिवार्य"
+    ],
+    "policeExamRelevance": "Essential for current recruitment eligibility, OTR compliance, and BNS/BNSS/BSA law orientation.",
+    "policeExamRelevanceHi": "तात्कालिक भर्ती पात्रता, ओटीआर प्रक्रिया एवं नवीन आपराधिक कानून पाठ्यक्रम हेतु अत्यंत उपयोगी।",
+    "flashcard": {
+      "front": "How many vacancies were notified in UP Police SI Advt. 25/2026 and what are the application dates?",
+      "frontHi": "यूपी पुलिस दरोगा विज्ञापन 25/2026 में कितने पद अधिसूचित किए गए और आवेदन तिथियां क्या हैं?",
+      "back": "1,668 Vacancies (115 SI Civil, 1,513 PAC Platoon Commander, 40 SSF). Apply Dec 5, 2026 – Jan 4, 2027.",
+      "backHi": "1,668 पद (115 सिविल SI, 1,513 PAC प्लाटून कमांडर, 40 SSF)। आवेदन: 5 दिसम्बर 2026 – 4 जनवरी 2027।"
+    },
+    "source": {
+      "name": "UPPRPB Official Portal (uppbpb.gov.in)",
+      "url": "https://uppbpb.gov.in/",
+      "verifiedDate": "2026-12-06"
+    },
+    "mcqs": [
+      {
+        "id": "CA-MCQ-2026-12-A",
+        "exam": "UPPRPB",
+        "post": "SI",
+        "subject": "Current Affairs",
+        "chapter": "UPPRPB Notifications",
+        "topic": "SI Recruitment 2026",
+        "difficulty": "easy",
+        "type": "mcq",
+        "question": "What pre-application registration system has UPPRPB made mandatory on uppbpb.gov.in before applying for direct recruitments like SI Advt. 25/2026?",
+        "questionHi": "यूपी पुलिस भर्ती बोर्ड ने एसआई विज्ञापन 25/2026 जैसी सीधी भर्तियों में आवेदन से पूर्व कौन सी पंजीकरण प्रणाली अनिवार्य की है?",
+        "options": ["Digilocker Token", "OTR (One Time Registration)", "PET Score Card", "CSC Aadhaar Card"],
+        "optionsHi": ["डिजिलॉकर टोकन", "ओटीआर (वन टाइम रजिस्ट्रेशन)", "पीईटी स्कोर कार्ड", "सीएससी आधार कार्ड"],
+        "answer": 1,
+        "explanation": "UPPRPB enforces mandatory One Time Registration (OTR) on uppbpb.gov.in for all applicants prior to form submission.",
+        "explanationHi": "UPPRPB ने सभी अभ्यर्थियों के लिए आवेदन से पूर्व वन टाइम रजिस्ट्रेशन (OTR) अनिवार्य किया है।",
+        "sourceType": "original",
+        "reference": "UPPRPB Official OTR Notice 2026",
+        "tags": ["Current Affairs", "UPPRPB", "OTR"]
+      }
+    ]
+  },
+  {
+    "id": "ca-up-2026-11-stpi",
+    "date": "2026-11-18",
+    "category": "Science & Tech",
+    "headline": "STPI Inaugurates India's 75th Technology Centre in Bareilly Focused on AI, IoT & Cybersecurity",
+    "headlineHi": "सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (STPI) का 75वां केंद्र उत्तर प्रदेश के बरेली में उद्घाटित",
+    "summary": "In November 2026, the Software Technology Parks of India (STPI) inaugurated its 75th centre nationwide in Bareilly, Uttar Pradesh, with an initial outlay of ₹18.25 crore. Designed to decentralize IT exports beyond NCR and Lucknow, the Bareilly centre features specialized incubation labs for Artificial Intelligence (AI), Internet of Things (IoT), and Cyber Security.",
+    "summaryHi": "नवम्बर 2026 में सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (STPI) ने उत्तर प्रदेश के बरेली में ₹18.25 करोड़ के निवेश से देश का 75वां केंद्र प्रारंभ किया। यह केंद्र रोहिलखंड क्षेत्र में आर्टिफिशियल इंटेलिजेंस (AI), इंटरनेट ऑफ थिंग्स (IoT) एवं साइबर सुरक्षा स्टार्टअप्स को बढ़ावा देगा।",
+    "keyFacts": [
+      "75th STPI Centre nationwide inaugurated in Bareilly, Uttar Pradesh (Nov 2026)",
+      "Investment outlay: ₹18.25 crore focusing on AI, IoT, and Cybersecurity",
+      "Boosts Tier-2 IT & Cyber ecosystem outside Noida and Lucknow"
+    ],
+    "keyFactsHi": [
+      "देश का 75वां STPI केंद्र बरेली (उ.प्र.) में स्थापित (नवम्बर 2026)",
+      "₹18.25 करोड़ की लागत; AI, IoT एवं साइबर सुरक्षा पर विशेष केंद्र",
+      "नोएडा-लखनऊ से बाहर टियर-2 शहरों में तकनीकी नवाचार को प्रोत्साहन"
+    ],
+    "policeExamRelevance": "Important for Computer Operator GK, UP Current Affairs & Science-Tech MCQs.",
+    "policeExamRelevanceHi": "कंप्यूटर ऑपरेटर सामान्य ज्ञान, यूपी करंट अफेयर्स एवं विज्ञान-प्रौद्योगिकी प्रश्नों के लिए महत्वपूर्ण।",
+    "flashcard": {
+      "front": "In which district of Uttar Pradesh was STPI's 75th Centre inaugurated in November 2026?",
+      "frontHi": "नवम्बर 2026 में उत्तर प्रदेश के किस जिले में STPI के 75वें केंद्र का उद्घाटन किया गया?",
+      "back": "Bareilly (focused on AI, IoT, and Cybersecurity with ₹18.25 crore investment).",
+      "backHi": "बरेली (AI, IoT व साइबर सुरक्षा केंद्रित, ₹18.25 करोड़ निवेश)।"
+    },
+    "source": {
+      "name": "Ministry of Electronics & IT / PIB India",
+      "url": "https://pib.gov.in/",
+      "verifiedDate": "2026-12-06"
+    },
+    "mcqs": [
+      {
+        "id": "CA-MCQ-2026-11-STPI",
+        "exam": "UPPRPB",
+        "post": "Computer Operator",
+        "subject": "Current Affairs",
+        "chapter": "UP Science & Tech",
+        "topic": "STPI Bareilly",
+        "difficulty": "medium",
+        "type": "mcq",
+        "question": "Where was India's 75th Software Technology Parks of India (STPI) centre inaugurated in November 2026?",
+        "questionHi": "नवम्बर 2026 में भारत का 75वां सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (STPI) केंद्र उत्तर प्रदेश में कहां उद्घाटित किया गया?",
+        "options": ["Meerut", "Bareilly", "Prayagraj", "Gorakhpur"],
+        "optionsHi": ["मेरठ", "बरेली", "प्रयागराज", "गोरखपुर"],
+        "answer": 1,
+        "explanation": "The 75th STPI centre was inaugurated in Bareilly in November 2026 to foster AI, IoT, and cybersecurity startups.",
+        "explanationHi": "नवम्बर 2026 में देश का 75वां STPI केंद्र उत्तर प्रदेश के बरेली जिले में उद्घाटित किया गया।",
+        "sourceType": "original",
+        "reference": "PIB / STPI Nov 2026 Release",
+        "tags": ["Current Affairs", "UP GK", "IT"]
+      }
+    ]
+  },
+  {
+    "id": "ca-up-2026-10-ramsar",
+    "date": "2026-10-16",
+    "category": "Uttar Pradesh",
+    "headline": "Sauj Jheel (Mainpuri) Added as Official Ramsar Wetland Site; UP Cabinet Approves 4 New Link Expressways",
+    "headlineHi": "मैनपुरी की 'सौज झील' रामसर आर्द्रभूमि सूची में शामिल; यूपी कैबिनेट ने 4 नए लिंक एक्सप्रेसवे को दी मंजूरी",
+    "summary": "In mid-October 2026, Sauj Jheel located in Mainpuri district of Uttar Pradesh earned designation as a Ramsar Wetland of International Importance, strengthening UP's status among states with rich bird habitats. Additionally, the UP Cabinet cleared four link expressways worth ₹17,542 crore alongside a Global Advisory Council to accelerate the state's $1 trillion economy target.",
+    "summaryHi": "अक्टूबर 2026 में उत्तर प्रदेश के मैनपुरी जिले में स्थित 'सौज झील' को अंतर्राष्ट्रीय महत्व की रामसर आर्द्रभूमि (Ramsar Site) घोषित किया गया। इसके साथ ही यूपी मंत्रिमंडल ने ₹17,542 करोड़ की लागत वाले चार नए लिंक एक्सप्रेसवे तथा 1 ट्रिलियन डॉलर अर्थव्यवस्था लक्ष्य हेतु ग्लोबल एडवाइजरी काउंसिल को मंजूरी प्रदान की।",
+    "keyFacts": [
+      "Sauj Jheel (Mainpuri, UP) designated as a Ramsar Wetland Site (Oct 2026)",
+      "UP Cabinet approved 4 Link Expressways worth over ₹17,542 crore",
+      "10th Ayodhya Deepotsav & Kashi Tamil Sangamam 5.0 (Varanasi) held in Nov 2026"
+    ],
+    "keyFactsHi": [
+      "सौज झील (मैनपुरी, उ.प्र.) अंतर्राष्ट्रीय रामसर साइट घोषित (अक्टूबर 2026)",
+      "₹17,542 करोड़ के 4 नए लिंक एक्सप्रेसवे एवं ग्लोबल एडवाइजरी काउंसिल को मंजूरी",
+      "नवम्बर 2026 में 10वां अयोध्या दीपोत्सव एवं वाराणसी में काशी तमिल संगमम 5.0 आयोजित"
+    ],
+    "policeExamRelevance": "High-probability UP Environment, Geography & State Affairs topic for Constable, SI & Jail Warder.",
+    "policeExamRelevanceHi": "आरक्षी, उप-निरीक्षक एवं कारागार वार्डर परीक्षा के उत्तर प्रदेश पर्यावरण व भूगोल खंड हेतु सर्वाधिक संभावित प्रश्न।",
+    "flashcard": {
+      "front": "In which district of Uttar Pradesh is Sauj Jheel (designated as a Ramsar Site in Oct 2026) situated?",
+      "frontHi": "अक्टूबर 2026 में रामसर साइट घोषित 'सौज झील' उत्तर प्रदेश के किस जिले में स्थित है?",
+      "back": "Mainpuri district, Uttar Pradesh.",
+      "backHi": "मैनपुरी जिला, उत्तर प्रदेश।"
+    },
+    "source": {
+      "name": "Environment Ministry / UP Information Dept",
+      "url": "https://information.up.gov.in/",
+      "verifiedDate": "2026-12-06"
+    },
+    "mcqs": [
+      {
+        "id": "CA-MCQ-2026-10-RAMSAR",
+        "exam": "UPPRPB",
+        "post": "Constable",
+        "subject": "Current Affairs",
+        "chapter": "UP Environment & Wetlands",
+        "topic": "Ramsar Sites in UP",
+        "difficulty": "medium",
+        "type": "mcq",
+        "question": "Sauj Jheel, which was added as a Ramsar Wetland site in October 2026, is located in which district of Uttar Pradesh?",
+        "questionHi": "अक्टूबर 2026 में रामसर आर्द्रभूमि स्थल के रूप में घोषित 'सौज झील' उत्तर प्रदेश के किस जिले में स्थित है?",
+        "options": ["Etawah", "Mainpuri", "Unnao", "Raebareli"],
+        "optionsHi": ["इटावा", "मैनपुरी", "उन्नाव", "रायबरेली"],
+        "answer": 1,
+        "explanation": "Sauj Jheel in Mainpuri district was added as a Ramsar Wetland of International Importance in October 2026.",
+        "explanationHi": "मैनपुरी जिले में स्थित सौज झील को अक्टूबर 2026 में अंतर्राष्ट्रीय महत्व की रामसर साइट घोषित किया गया।",
+        "sourceType": "original",
+        "reference": "Ramsar Convention / UP Forest Dept Oct 2026",
+        "tags": ["Current Affairs", "UP GK", "Environment"]
+      }
+    ]
+  },
+  {
     "id": "ca-sec-2026-01",
     "date": "2026-09-20",
     "category": "Police & Security",
     "headline": "UP Police Upgrades 'Emergency Response Support System (ERSS) 112' with AI Automated Dispatch & Real-Time Incident Heatmaps",
     "headlineHi": "उत्तर प्रदेश पुलिस ने 'डायल 112' आपातकालीन सेवा को एआई ऑटोमेटेड डिस्पैच और रियल-टाइम हॉटस्पॉट मैपिंग से किया अपग्रेड",
-    "summary": "The Uttar Pradesh Police Department has officially inaugurated its next-generation Dial 112 Command and Control System at the Police Headquarters in Lucknow. Integrated with artificial intelligence algorithms and geo-spatial analytics, the modernized platform reduces average police response times in urban commissionerates to under 7.5 minutes and rural districts to under 12 minutes. The system integrates seamless video-calling distress triggers for women via the 1090 Women Power Line backend and facilitates immediate automated alerting of the nearest Police Response Vehicle (PRV). Furthermore, dynamic incident heatmaps enable senior officers to preemptively patrol crime-prone intersections and sensitive highway corridors.",
+    "summary": "The Uttar Pradesh Police Department has officially inaugurated its next-generation Dial 112 Command and Control System at the Police Headquarters in Lucknow. Integrated with artificial intelligence algorithms and geo-spatial analytics, the modernized platform reduces average police response times in urban commissionerates to under 7.5 minutes and rural districts to under 12 minutes. The system integrates seamless video-calling distress triggers for women via the 1090 Women Power Line backend and facilitates immediate automated alerting of the nearest Police Response Vehicle (PRV).",
     "summaryHi": "उत्तर प्रदेश पुलिस ने लखनऊ मुख्यालय में अपनी अगली पीढ़ी की 'डायल 112' आपातकालीन प्रतिक्रिया प्रणाली का नवीनीकरण किया है। एआई और जीआईएस मैपिंग से लैस यह प्रणाली शहरी क्षेत्रों में पुलिस रिस्पांस टाइम को घटाकर 7.5 मिनट और ग्रामीण क्षेत्रों में 12 मिनट से कम करने में सक्षम है। इसमें महिला सुरक्षा हेतु 'वूमेन पावर लाइन 1090' का स्वतः एकीकरण तथा निकटतम पीआरवी वाहन को त्वरित जीपीएस अलर्ट भेजने की व्यवस्था की गई है।",
     "keyFacts": [
       "Average urban police response time targeted below 7.5 minutes",
@@ -30,7 +194,7 @@
     "source": {
       "name": "UP Police Official Press Note & Department of Home, UP",
       "url": "https://uppbpb.gov.in/",
-      "verifiedDate": "2026-09-24"
+      "verifiedDate": "2026-12-06"
     },
     "mcqs": [
       {
@@ -61,12 +225,12 @@
     "category": "Uttar Pradesh",
     "headline": "Uttar Pradesh Government Expedites Bundelkhand Industrial Expressway and Green Energy Corridor",
     "headlineHi": "उत्तर प्रदेश सरकार ने बुंदेलखंड औद्योगिक गलियारा एवं हरित ऊर्जा गलियारा परियोजना में लाई तेजी",
-    "summary": "To accelerate manufacturing, defense production, and logistics in the southern region of Uttar Pradesh, the state cabinet chaired by Chief Minister Yogi Adityanath sanctioned enhanced financial outlays for the Bundelkhand Industrial Development Authority (BIDA). Spanning 35,000 acres across Jhansi and surrounding tehsils, BIDA represents the first new planned industrial township in Uttar Pradesh since Noida in 1976. The node connects directly to the 296-km long Bundelkhand Expressway and the UP Defence Industrial Corridor, hosting artillery, drone, and electronics fabrication clusters.",
+    "summary": "To accelerate manufacturing, defense production, and logistics in the southern region of Uttar Pradesh, the state cabinet sanctioned enhanced financial outlays for the Bundelkhand Industrial Development Authority (BIDA). Spanning 35,000 acres across Jhansi and surrounding tehsils, BIDA represents the first new planned industrial township in Uttar Pradesh since Noida in 1976. The node connects directly to the 296-km long Bundelkhand Expressway and the UP Defence Industrial Corridor.",
     "summaryHi": "उत्तर प्रदेश मंत्रिमंडल ने झांसी और निकटवर्ती क्षेत्रों में 35,000 एकड़ में विस्तृत 'बुंदेलखंड औद्योगिक विकास प्राधिकरण (BIDA)' के त्वरित विकास हेतु अतिरिक्त वित्तीय प्रावधानों को स्वीकृति दी है। 1976 में नोएडा के गठन के उपरांत यह राज्य का पहला नया नियोजित औद्योगिक शहर है। यह नोड 296 किमी लम्बे बुंदेलखंड एक्सप्रेसवे तथा रक्षा औद्योगिक गलियारे से सीधे जुड़ा हुआ है।",
     "keyFacts": [
       "BIDA is the first new planned industrial authority in UP since Noida (1976)",
       "Location: Jhansi district spanning over 35,000 acres",
-      "Direct linkage with 296-km Bundelkhand Expressway (starts at Chitrakoot, ends at Kudrail in Etawah connecting Agra-Lucknow Expressway)",
+      "Direct linkage with 296-km Bundelkhand Expressway (Chitrakoot to Kudrail in Etawah)",
       "Part of the Uttar Pradesh Defence Industrial Corridor comprising 6 nodes (Lucknow, Kanpur, Jhansi, Agra, Aligarh, Chitrakoot)"
     ],
     "keyFactsHi": [
@@ -86,7 +250,7 @@
     "source": {
       "name": "UP Information & Public Relations Department",
       "url": "https://information.up.gov.in/",
-      "verifiedDate": "2026-09-24"
+      "verifiedDate": "2026-12-06"
     },
     "mcqs": [
       {
@@ -117,7 +281,7 @@
     "category": "Police & Security",
     "headline": "Implementation of Bharatiya Nyaya Sanhita (BNS) & Forensics-Led Criminal Investigations Completed Across All 75 Districts of UP",
     "headlineHi": "उत्तर प्रदेश के सभी 75 जनपदों में भारतीय न्याय संहिता (BNS) एवं फोरेंसिक साक्ष्य संकलन का पूर्ण क्रियान्वयन",
-    "summary": "Following the nationwide enactment of the new criminal laws (BNS, BNSS, and BSA), Uttar Pradesh Police has fully deployed forensic mobile vans (Forensic Science Laboratory units) in every district headquarters. Under Section 176(3) of the BNSS, forensic videography and sample collection is mandatory for all offences carrying a sentence of 7 years or more. Special training capsules conducted by the UP State Institute of Forensic Sciences (UPSIFS), Lucknow have trained over 65,000 sub-inspectors and constables in chain-of-custody protocols for digital evidence under Section 63 BSA.",
+    "summary": "Following the nationwide enactment of the new criminal laws (BNS, BNSS, and BSA), Uttar Pradesh Police has fully deployed forensic mobile vans (Forensic Science Laboratory units) in every district headquarters. Under Section 176(3) of the BNSS, forensic videography and sample collection is mandatory for all offences carrying a sentence of 7 years or more.",
     "summaryHi": "नए आपराधिक कानूनों के प्रभावी होने के बाद, उत्तर प्रदेश पुलिस ने राज्य के सभी 75 जिलों में मोबाइल फोरेंसिक वैन तैनात की हैं। BNSS की धारा 176(3) के अनुसार 7 वर्ष या उससे अधिक की सजा वाले मामलों में फोरेंसिक साक्ष्य संकलन अनिवार्य है। लखनऊ स्थित 'यूपी स्टेट इंस्टीट्यूट ऑफ फोरेंसिक साइंसेज (UPSIFS)' द्वारा 65,000 से अधिक पुलिसकर्मियों को डिजिटल साक्ष्य संकलन में प्रशिक्षित किया गया है।",
     "keyFacts": [
       "Mandatory crime scene forensic visit for offences carrying >= 7 years imprisonment (BNSS 176(3))",
@@ -142,7 +306,7 @@
     "source": {
       "name": "Ministry of Home Affairs & UP Police Training Directorate",
       "url": "https://uppbpb.gov.in/",
-      "verifiedDate": "2026-09-24"
+      "verifiedDate": "2026-12-06"
     },
     "mcqs": [
       {

@@ -1,0 +1,162 @@
+{
+  "id": "UPPRPB-CONSTABLE-2026",
+  "postKey": "constable",
+  "post": "Constable Civil Police & Special Security Force (SSF) 2026 (18/2026)",
+  "postHi": "आरक्षी नागरिक पुलिस एवं विशेष सुरक्षा बल (SSF) भर्ती 2026 (विज्ञापन 18/2026)",
+  "cycle": "2026-2027",
+  "vacancies": 2954,
+  "status": "APPLICATION OPEN",
+  "currentStage": "Online Application & OTR Open (Dec 11, 2026 – Jan 10, 2027)",
+  "currentStageHi": "ऑनलाइन आवेदन एवं ओटीआर सक्रिय (11 दिसम्बर 2026 – 10 जनवरी 2027)",
+  "officialSource": "https://uppbpb.gov.in/",
+  "notificationDate": "2026-12-10",
+  "lastVerified": "2026-12-12",
+  "version": "2026.12",
+  "stages": [
+    {
+      "id": "stage-notif",
+      "name": "Advt. 18/2026 Released",
+      "nameHi": "विज्ञापन 18/2026 जारी",
+      "status": "completed",
+      "dateText": "Dec 10, 2026",
+      "noticeUrl": "https://uppbpb.gov.in/"
+    },
+    {
+      "id": "stage-app",
+      "name": "Online Application & OTR",
+      "nameHi": "ऑनलाइन आवेदन एवं ओटीआर",
+      "status": "current",
+      "dateText": "Dec 11 – Jan 10, 2027",
+      "noticeUrl": "https://uppbpb.gov.in/"
+    },
+    {
+      "id": "stage-fee-adj",
+      "name": "Fee Adjustment & Correction",
+      "nameHi": "शुल्क समायोजन / संशोधन",
+      "status": "upcoming",
+      "dateText": "Till Jan 13, 2027"
+    },
+    {
+      "id": "stage-written",
+      "name": "Written Exam (Offline OMR)",
+      "nameHi": "लिखित परीक्षा (ऑफलाइन ओएमआर)",
+      "status": "upcoming",
+      "dateText": "2027 (TBA)"
+    },
+    {
+      "id": "stage-dvpst",
+      "name": "Document Verification & PST",
+      "nameHi": "अभिलेख संवीक्षा एवं PST",
+      "status": "upcoming"
+    },
+    {
+      "id": "stage-pet",
+      "name": "Physical Efficiency Test (PET)",
+      "nameHi": "शारीरिक दक्षता परीक्षा (दौड़)",
+      "status": "upcoming"
+    },
+    {
+      "id": "stage-final",
+      "name": "Final Selection & Medical",
+      "nameHi": "अंतिम चयन एवं चिकित्सा",
+      "status": "upcoming"
+    }
+  ],
+  "eligibility": {
+    "ageLimit": {
+      "min": 18,
+      "max": 25,
+      "relaxation": "As on July 1, 2026: Male (Gen/EWS) 18–22 yrs; Female (Gen/EWS) 18–25 yrs. Reserved category relaxations per UP Govt rules.",
+      "relaxationHi": "1 जुलाई 2026 को: पुरुष (सामान्य/EWS) 18–22 वर्ष; महिला 18–25 वर्ष। आरक्षित वर्गों हेतु नियमानुसार छूट।"
+    },
+    "qualification": "Passed Class 12th (Intermediate / 10+2) or equivalent examination from a recognized Board in India.",
+    "qualificationHi": "भारत में विधि द्वारा स्थापित बोर्ड द्वारा 12वीं कक्षा (इंटरमीडिएट / 10+2) उत्तीर्ण अथवा समकक्ष।",
+    "nationality": "Citizen of India",
+    "maritalStatus": "A candidate who has more than one spouse living shall not be eligible.",
+    "specialRequirements": [
+      "Vacancy Split: 2,060 Constable Civil Police (Male/Female) + 894 Constable Special Security Force (SSF - Male only)",
+      "Mandatory One Time Registration (OTR) on uppbpb.gov.in prior to applying",
+      "Application Fee: ₹500 (Gen/OBC/EWS), ₹400 (SC/ST/Female)"
+    ],
+    "specialRequirementsHi": [
+      "पद विवरण: 2,060 आरक्षी नागरिक पुलिस (पुरुष/महिला) + 894 आरक्षी विशेष सुरक्षा बल (SSF - केवल पुरुष)",
+      "uppbpb.gov.in पर आवेदन से पूर्व वन टाइम रजिस्ट्रेशन (OTR) अनिवार्य",
+      "आवेदन शुल्क: ₹500 (सामान्य/OBC/EWS), ₹400 (SC/ST/महिला)"
+    ]
+  },
+  "examPattern": {
+    "mode": "Offline (OMR)",
+    "totalQuestions": 150,
+    "totalMarks": 300,
+    "durationMinutes": 120,
+    "marksPerQuestion": 2,
+    "negativeMarking": 0.5,
+    "qualifyingCriteria": "Offline OMR objective exam (+2 marks per correct answer; verify Advt. 18/2026 PDF for cycle-specific negative marking), followed by qualifying DV/PST and PET.",
+    "qualifyingCriteriaHi": "ऑफलाइन ओएमआर परीक्षा (+2 अंक प्रति सही उत्तर; नकारात्मक अंकन हेतु विज्ञापन 18/2026 देखें), तत्पश्चात DV/PST व PET।",
+    "sections": [
+      {
+        "id": "sec-gk",
+        "name": "General Knowledge",
+        "nameHi": "सामान्य ज्ञान",
+        "questions": 38,
+        "marks": 76
+      },
+      {
+        "id": "sec-hindi",
+        "name": "General Hindi",
+        "nameHi": "सामान्य हिन्दी",
+        "questions": 37,
+        "marks": 74
+      },
+      {
+        "id": "sec-maths",
+        "name": "Numerical & Mental Ability",
+        "nameHi": "संख्यात्मक एवं मानसिक योग्यता",
+        "questions": 38,
+        "marks": 76
+      },
+      {
+        "id": "sec-reasoning",
+        "name": "Mental Aptitude, IQ & Reasoning Ability",
+        "nameHi": "मानसिक अभिरुचि, बुद्धिलब्धि एवं तार्किक क्षमता",
+        "questions": 37,
+        "marks": 74
+      }
+    ]
+  },
+  "physical": [
+    {
+      "category": "PST",
+      "title": "Height (ऊंचाई)",
+      "titleHi": "ऊंचाई (Height)",
+      "maleGenObcSc": "168 cm",
+      "maleSt": "160 cm",
+      "femaleGenObcSc": "152 cm",
+      "femaleSt": "147 cm"
+    },
+    {
+      "category": "PST",
+      "title": "Chest (सीना) - Male only",
+      "titleHi": "सीना (फुलाव सहित) - केवल पुरुष",
+      "maleGenObcSc": "79 cm (unexpanded) / 84 cm (expanded)",
+      "maleSt": "77 cm (unexpanded) / 82 cm (expanded)",
+      "femaleGenObcSc": "Not Applicable",
+      "femaleSt": "Not Applicable"
+    },
+    {
+      "category": "PET",
+      "title": "Running (दौड़)",
+      "titleHi": "दौड़ (PET)",
+      "maleGenObcSc": "4.8 km in maximum 25 minutes",
+      "maleSt": "4.8 km in maximum 25 minutes",
+      "femaleGenObcSc": "2.4 km in maximum 14 minutes",
+      "femaleSt": "2.4 km in maximum 14 minutes"
+    }
+  ],
+  "links": {
+    "officialNotification": "https://uppbpb.gov.in/",
+    "applyUrl": "https://uppbpb.gov.in/",
+    "syllabusPdf": "https://uppbpb.gov.in/",
+    "otrUrl": "https://uppbpb.gov.in/"
+  }
+}

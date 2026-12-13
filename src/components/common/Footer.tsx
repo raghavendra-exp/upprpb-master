@@ -51,11 +51,11 @@ export const Footer: React.FC<FooterProps> = ({
               {language === 'hi' ? 'भर्ती संवर्ग (Cadres)' : 'Recruitment Cadres'}
             </h4>
             <ul className="space-y-1 text-slate-400 text-xs">
+              <li><button onClick={() => onNavigate('si')} className="hover:text-amber-400">Sub-Inspector (SI 2026)</button></li>
               <li><button onClick={() => onNavigate('constable')} className="hover:text-amber-400">Constable Civil Police & PAC</button></li>
-              <li><button onClick={() => onNavigate('si')} className="hover:text-amber-400">Sub-Inspector (SI) Master</button></li>
               <li><button onClick={() => onNavigate('computer')} className="hover:text-amber-400">Computer Operator Grade-A</button></li>
-              <li><button onClick={() => onNavigate('radio')} className="hover:text-amber-400">Radio Police Cadre</button></li>
-              <li><button onClick={() => onNavigate('ministerial')} className="hover:text-amber-400">ASI Ministerial & Clerk</button></li>
+              <li><button onClick={() => onNavigate('current-affairs')} className="hover:text-amber-400">UP Current Affairs (2026)</button></li>
+              <li><button onClick={() => onNavigate('notices')} className="hover:text-amber-400">Official Notice Archive</button></li>
             </ul>
           </div>
 

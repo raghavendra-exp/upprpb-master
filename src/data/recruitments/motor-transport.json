@@ -1,46 +1,44 @@
 {
   "id": "UPPRPB-MOTOR-TRANSPORT-2025",
   "postKey": "motor-transport",
-  "post": "Police Motor Transport (Driver / MT)",
-  "postHi": "पुलिस मोटर परिवहन (चालक / एम.टी. शाखा)",
-  "cycle": "2025-2026",
-  "vacancies": 1500,
-  "status": "UPCOMING",
-  "currentStage": "Cadre Restructuring & Driver Service Rules Notification",
-  "currentStageHi": "संवर्ग पुनर्गठन एवं चालक सेवा नियमावली अधिसूचना",
+  "post": "Police Motor Transport (Constable Driver Selection)",
+  "postHi": "पुलिस मोटर परिवहन (आरक्षी चालक चयन / एम.टी. शाखा)",
+  "cycle": "2026 Departmental + MT",
+  "vacancies": 936,
+  "status": "PET",
+  "currentStage": "Driving Skill Test (Garaging & Trade Test) Commencing Dec 7, 2026",
+  "currentStageHi": "चालन दक्षता परीक्षा (गैराजिंग एवं ड्राइविंग टेस्ट) 7 दिसम्बर 2026 से प्रारंभ",
   "officialSource": "https://uppbpb.gov.in/",
-  "notificationDate": "2025-12-01",
-  "lastVerified": "2026-09-24",
-  "version": "2026.1",
+  "notificationDate": "2026-11-20",
+  "lastVerified": "2026-12-06",
+  "version": "2026.12",
   "stages": [
     {
       "id": "stage-notif",
-      "name": "Notification Release",
-      "nameHi": "विस्तृत विज्ञापन",
-      "status": "upcoming"
-    },
-    {
-      "id": "stage-written",
-      "name": "Written Exam (Traffic Rules & GK)",
-      "nameHi": "लिखित परीक्षा (यातायात नियम एवं सामान्य ज्ञान)",
-      "status": "upcoming"
+      "name": "Driver Rules & Screening Notice",
+      "nameHi": "चालक चयन एवं पात्रता सूची जारी",
+      "status": "completed",
+      "dateText": "Nov 20, 2026",
+      "noticeUrl": "https://uppbpb.gov.in/"
     },
     {
       "id": "stage-trade",
-      "name": "Driving Skill & Technical Trade Test",
-      "nameHi": "ड्राइविंग दक्षता एवं तकनीकी ट्रेड टेस्ट",
-      "status": "upcoming"
+      "name": "Driving Skill & Garaging Test (936 Eligible)",
+      "nameHi": "चालन दक्षता एवं गैराजिंग परीक्षा (936 पात्र)",
+      "status": "current",
+      "dateText": "From Dec 7, 2026",
+      "noticeUrl": "https://uppbpb.gov.in/"
     },
     {
       "id": "stage-dvpst",
-      "name": "PST & DV",
-      "nameHi": "शारीरिक मानक एवं अभिलेख संवीक्षा",
+      "name": "License & Record Verification",
+      "nameHi": "लाइसेंस एवं अभिलेख संवीक्षा",
       "status": "upcoming"
     },
     {
       "id": "stage-final",
-      "name": "Final Selection",
-      "nameHi": "अंतिम चयन",
+      "name": "Final Selection List",
+      "nameHi": "अंतिम चयन सूची",
       "status": "upcoming"
     }
   ],
@@ -48,17 +46,21 @@
     "ageLimit": {
       "min": 21,
       "max": 28,
-      "relaxation": "5 years relaxation for SC/ST/OBC of UP",
-      "relaxationHi": "उत्तर प्रदेश के आरक्षित वर्ग हेतु 5 वर्ष की छूट"
+      "relaxation": "Departmental Constable (Civil/Armed/PAC) rules + UP Govt relaxation where applicable",
+      "relaxationHi": "मोटर परिवहन शाखा अधीनस्थ अधिकारी सेवा नियमावली 2015 के अनुसार पात्रता"
     },
-    "qualification": "Passed 10th or 12th standard + Valid Heavy Motor Vehicle (HMV) / Light Motor Vehicle (LMV) Driving License with minimum 2-3 years clean driving record.",
-    "qualificationHi": "हाईस्कूल/इंटरमीडिएट उत्तीर्ण + वैध भारी/हल्के मोटर वाहन (HMV/LMV) का ड्राइविंग लाइसेंस एवं न्यूनतम 2-3 वर्ष का अनुभव।",
+    "qualification": "Serving eligible Constables (Civil Police/Armed Police/PAC) & HMV/LMV license holders meeting UP Police Motor Transport Service Rules 2015.",
+    "qualificationHi": "उ.प्र. पुलिस मोटर परिवहन शाखा सेवा नियमावली 2015 के अंतर्गत पात्र आरक्षी व वैध ड्राइविंग लाइसेंस धारक।",
     "nationality": "Citizen of India",
     "specialRequirements": [
+      "Nov 20, 2026 Official Notice: 936 candidates scheduled for Driving Skill Test starting Dec 7, 2026",
+      "Mandatory Garaging Test (parking inside marked symbolic boundaries without touching walls/cones)",
       "Technical knowledge of vehicle mechanics, road signs, traffic laws, and preventive maintenance"
     ],
     "specialRequirementsHi": [
-      "वाहन यांत्रिकी, यातायात संकेत, मोटर वाहन अधिनियम एवं निवारक रख-रखाव का व्यावहारिक ज्ञान"
+      "20 नवम्बर 2026 विज्ञप्ति: 936 पात्र अभ्यर्थियों की चालन दक्षता परीक्षा 7 दिसम्बर 2026 से प्रारंभ",
+      "अनिवार्य गैराजिंग टेस्ट (प्रतीकात्मक दीवारों/सीमाओं को छुए बिना वाहन पार्क करना)",
+      "वाहन यांत्रिकी, यातायात संकेत, मोटर वाहन अधिनियम एवं निवारक रख-रखाव का ज्ञान"
     ]
   },
   "examPattern": {
@@ -68,6 +70,8 @@
     "durationMinutes": 90,
     "marksPerQuestion": 2,
     "negativeMarking": 0.5,
+    "qualifyingCriteria": "Driving Efficiency / Garaging Test & Mechanical Assessment as per Nov 20, 2026 circular",
+    "qualifyingCriteriaHi": "20 नवम्बर 2026 के परिपत्र अनुसार चालन दक्षता व गैराजिंग परीक्षण उत्तीर्ण करना अनिवार्य।",
     "sections": [
       {
         "id": "sec-traffic-motor",

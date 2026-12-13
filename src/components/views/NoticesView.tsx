@@ -88,38 +88,41 @@ export const NoticesView: React.FC<NoticesViewProps> = ({
       {/* Filter and Search Bar */}
       <div className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         
-        <div className="flex space-x-2 overflow-x-auto pb-1 scrollbar-none">
+        <div
+          onWheel={(e) => { if (e.deltaY !== 0) e.currentTarget.scrollLeft += e.deltaY; }}
+          className="flex space-x-2 overflow-x-auto pb-1 scrollable-tabs scroll-smooth"
+        >
           <button
             onClick={() => setSelectedPost('all')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
-              selectedPost === 'all' ? 'bg-amber-500 text-slate-950 font-bold' : 'bg-slate-800 text-slate-300'
+            className={`flex-shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition border cursor-pointer ${
+              selectedPost === 'all' ? 'bg-amber-500 text-slate-950 font-bold border-amber-500' : 'bg-slate-800 text-slate-300 border-slate-700'
             }`}
           >
             All Notices
           </button>
           <button
-            onClick={() => setSelectedPost('constable')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
-              selectedPost === 'constable' ? 'bg-amber-500 text-slate-950 font-bold' : 'bg-slate-800 text-slate-300'
-            }`}
-          >
-            Constable
-          </button>
-          <button
             onClick={() => setSelectedPost('sub-inspector')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
-              selectedPost === 'sub-inspector' ? 'bg-amber-500 text-slate-950 font-bold' : 'bg-slate-800 text-slate-300'
+            className={`flex-shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition border cursor-pointer ${
+              selectedPost === 'sub-inspector' ? 'bg-amber-500 text-slate-950 font-bold border-amber-500' : 'bg-slate-800 text-slate-300 border-slate-700'
             }`}
           >
             SI (Sub-Inspector)
           </button>
           <button
-            onClick={() => setSelectedPost('computer')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
-              selectedPost === 'computer' ? 'bg-amber-500 text-slate-950 font-bold' : 'bg-slate-800 text-slate-300'
+            onClick={() => setSelectedPost('constable')}
+            className={`flex-shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition border cursor-pointer ${
+              selectedPost === 'constable' ? 'bg-amber-500 text-slate-950 font-bold border-amber-500' : 'bg-slate-800 text-slate-300 border-slate-700'
             }`}
           >
-            Computer Operator
+            Constable
+          </button>
+          <button
+            onClick={() => setSelectedPost('driver')}
+            className={`flex-shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold transition border cursor-pointer ${
+              selectedPost === 'driver' ? 'bg-amber-500 text-slate-950 font-bold border-amber-500' : 'bg-slate-800 text-slate-300 border-slate-700'
+            }`}
+          >
+            Driver / MT
           </button>
         </div>
 

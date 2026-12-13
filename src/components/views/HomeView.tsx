@@ -13,15 +13,23 @@ import {
   ArrowRight, 
   ExternalLink,
   MapPin,
-  Award
+  Award,
+  Newspaper
 } from 'lucide-react';
 import { ViewType } from '../common/Sidebar';
 import { questionStats } from '../../data/questions';
 import currentDataRaw from '../../data/recruitments/current.json';
+import si2026DataRaw from '../../data/recruitments/si-2026.json';
+import constable2026DataRaw from '../../data/recruitments/constable-2026.json';
+import constableDataRaw from '../../data/recruitments/constable-2025.json';
+import computerDataRaw from '../../data/recruitments/computer-operator.json';
+import radioDataRaw from '../../data/recruitments/radio-police.json';
+import ministerialDataRaw from '../../data/recruitments/ministerial.json';
+import jailDataRaw from '../../data/recruitments/jail-warder.json';
 
 interface HomeViewProps {
   language: 'hi' | 'en';
-  onNavigate: (view: ViewType) => void;
+  onNavigate: (view: ViewType, context?: any) => void;
 }
 
 export const HomeView: React.FC<HomeViewProps> = ({
@@ -150,13 +158,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         <div className="p-4 rounded-2xl bg-slate-900/80 border border-slate-800 shadow-md">
           <div className="text-2xl sm:text-3xl font-black text-purple-400 font-mono">
-            73,470+
+            {currentSummary.totalTrackedVacancies.toLocaleString('en-IN')}+
           </div>
           <div className="text-xs sm:text-sm font-semibold text-white mt-1">
             {language === 'hi' ? 'ट्रैक्ड भर्ती रिक्तियां' : 'Tracked Vacancies'}
           </div>
           <div className="text-[11px] text-slate-400 mt-0.5">
-            {language === 'hi' ? 'आरक्षी, दरोगा, रेडियो, लिपिक' : 'Constable, SI, Radio & Clerical'}
+            {language === 'hi' ? 'SI 2026 (1,668), आरक्षी, जेल वार्डर व तकनीकी' : 'SI 2026 (Open), Constable, Warder & Tech'}
           </div>
         </div>
       </div>
@@ -225,63 +233,90 @@ export const HomeView: React.FC<HomeViewProps> = ({
             onClick={() => onNavigate('recruitments')}
             className="text-xs sm:text-sm text-blue-400 hover:text-blue-300 font-semibold flex items-center space-x-1"
           >
-            <span>{language === 'hi' ? 'सभी 8 संवर्ग' : 'All 8 Cadres'}</span>
+            <span>{language === 'hi' ? `सभी ${currentSummary.activeRecruitments.length} चक्र देखें` : `All ${currentSummary.activeRecruitments.length} Cycles`}</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           
-          {/* Constable Card */}
+          {/* Sub-Inspector 2026 Live Card */}
           <div 
-            onClick={() => onNavigate('constable')}
-            className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
+            onClick={() => onNavigate('si')}
+            className="p-5 rounded-2xl bg-slate-900 border border-emerald-500/40 hover:border-emerald-400 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="p-3 rounded-xl bg-amber-500/10 text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition">
-                <CheckCircle2 className="w-6 h-6" />
+              <div className="p-3 rounded-xl bg-emerald-500/15 text-emerald-400 group-hover:bg-emerald-600 group-hover:text-white transition">
+                <Scale className="w-6 h-6" />
               </div>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                60,244 Posts (PET Active)
+              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 animate-pulse">
+                {si2026DataRaw.vacancies.toLocaleString('en-IN')} Posts • APPLY NOW
               </span>
             </div>
-            <h3 className="text-lg font-bold text-white group-hover:text-amber-400 transition">
-              {language === 'hi' ? 'आरक्षी नागरिक पुलिस एवं पीएसी' : 'UP Police Constable Civil/PAC'}
+            <h3 className="text-lg font-bold text-white group-hover:text-emerald-400 transition">
+              {language === 'hi' ? 'उप-निरीक्षक (दरोगा) भर्ती 2026' : 'Sub-Inspector (SI 2026) — Advt. 25/2026'}
             </h3>
             <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
               {language === 'hi' 
-                ? '150 प्रश्न • 300 अंक • -0.5 नेगेटिव मार्किंग • दौड़: पुरुष 4.8 किमी (25 मिनट) / महिला 2.4 किमी (14 मिनट)' 
-                : '150 Qs • 300 Marks • -0.5 Negative • PET Run: 4.8 km in 25 min (Male) / 2.4 km in 14 min (Female)'}
+                ? 'आवेदन: 5 दिसम्बर 2026 – 4 जनवरी 2027 • 160 OMR प्रश्न • 400 अंक • नवीन BNS/BNSS/BSA पाठ्यक्रम' 
+                : 'Apply Dec 5, 2026 – Jan 4, 2027 • 160 OMR Qs • 400 Marks • Updated BNS/BNSS/BSA Syllabus • 35% Cutoff'}
             </p>
-            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-amber-400 font-semibold">
-              <span>{language === 'hi' ? 'कांस्टेबल मॉड्यूल खोलें' : 'Open Constable Hub'}</span>
+            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-emerald-400 font-semibold">
+              <span>{language === 'hi' ? 'दरोगा 2026 मॉड्यूल खोलें' : 'Open SI 2026 Hub'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
             </div>
           </div>
 
-          {/* Sub-Inspector Card */}
+          {/* Constable 2026 Live Card */}
           <div 
-            onClick={() => onNavigate('si')}
-            className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-blue-500/50 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
+            onClick={() => onNavigate('constable')}
+            className="p-5 rounded-2xl bg-slate-900 border border-amber-500/40 hover:border-amber-400 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
           >
             <div className="flex items-center justify-between mb-3">
-              <div className="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition">
-                <Scale className="w-6 h-6" />
+              <div className="p-3 rounded-xl bg-amber-500/15 text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition">
+                <CheckCircle2 className="w-6 h-6" />
               </div>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">
-                4,543 Posts (CBT Mode)
+              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 animate-pulse">
+                {constable2026DataRaw.vacancies.toLocaleString('en-IN')} Posts • APPLY NOW
               </span>
             </div>
-            <h3 className="text-lg font-bold text-white group-hover:text-blue-400 transition">
-              {language === 'hi' ? 'उप-निरीक्षक (दरोगा) एवं प्लाटून कमांडर' : 'Sub-Inspector (SI) Master'}
+            <h3 className="text-lg font-bold text-white group-hover:text-amber-400 transition">
+              {language === 'hi' ? 'आरक्षी एवं SSF भर्ती 2026 (विज्ञापन 18/2026)' : 'Constable & SSF 2026 — Advt. 18/2026'}
             </h3>
             <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
               {language === 'hi' 
-                ? '160 प्रश्न • 400 अंक • मूल विधि (BNS/BNSS) + संविधान + हिन्दी + गणित + रीजनिंग • न्यूनतम 35% विषयवार कटऑफ' 
-                : '160 Qs • 400 Marks • Basic Law (BNS/BNSS) + Constitution + Hindi + Maths + Reasoning • 35% Sectional Cutoff'}
+                ? `आवेदन: 11 दिसम्बर 2026 – 10 जनवरी 2027 • 150 OMR प्रश्न • 300 अंक (पूर्व ${constableDataRaw.vacancies.toLocaleString('en-IN')} पद स्कोरकार्ड 15 दिसम्बर तक)` 
+                : `Apply Dec 11 – Jan 10, 2027 • 150 OMR Qs • 300 Marks (Prev ${constableDataRaw.vacancies.toLocaleString('en-IN')} Scorecard live till Dec 15)`}
             </p>
-            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-blue-400 font-semibold">
-              <span>{language === 'hi' ? 'दरोगा मॉड्यूल खोलें' : 'Open SI Hub'}</span>
+            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-amber-400 font-semibold">
+              <span>{language === 'hi' ? 'कांस्टेबल 2026 मॉड्यूल खोलें' : 'Open Constable 2026 Hub'}</span>
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
+            </div>
+          </div>
+
+          {/* Jail Warder Card */}
+          <div 
+            onClick={() => onNavigate('recruitments', { postKey: 'jail-warder' })}
+            className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-orange-500/50 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
+          >
+            <div className="flex items-center justify-between mb-3">
+              <div className="p-3 rounded-xl bg-orange-500/10 text-orange-400 group-hover:bg-orange-600 group-hover:text-white transition">
+                <Shield className="w-6 h-6" />
+              </div>
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">
+                {jailDataRaw.vacancies.toLocaleString('en-IN')} Posts ({jailDataRaw.status})
+              </span>
+            </div>
+            <h3 className="text-lg font-bold text-white group-hover:text-orange-400 transition">
+              {language === 'hi' ? 'कारागार वार्डर (Jail Warder)' : 'UP Police Jail Warder'}
+            </h3>
+            <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              {language === 'hi' 
+                ? '150 प्रश्न • 300 अंक • आवेदन पूर्ण, लिखित परीक्षा तिथि प्रतीक्षित • नया पाठ्यक्रम जोड़ा गया' 
+                : '150 Qs • 300 Marks • Applications Closed, Exam Date Awaited • Full Appendix Syllabus Included'}
+            </p>
+            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-orange-400 font-semibold">
+              <span>{language === 'hi' ? 'जेल वार्डर विवरण देखें' : 'Open Jail Warder Details'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
             </div>
           </div>
@@ -296,19 +331,46 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <Keyboard className="w-6 h-6" />
               </div>
               <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
-                985 Posts (Written + Typing)
+                {computerDataRaw.vacancies.toLocaleString('en-IN')} Posts (21/2025)
               </span>
             </div>
             <h3 className="text-lg font-bold text-white group-hover:text-cyan-400 transition">
-              {language === 'hi' ? 'कंप्यूटर ऑपरेटर ग्रेड-ए व प्रोग्रामर' : 'Computer Operator Grade-A'}
+              {language === 'hi' ? 'कंप्यूटर ऑपरेटर ग्रेड-ए (21/2025)' : 'Computer Operator Grade-A'}
             </h3>
             <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
               {language === 'hi' 
-                ? '160 प्रश्न • 200 अंक • कंप्यूटर विज्ञान 80 प्रश्न (100 अंक) + टंकण परीक्षा (हिन्दी 25 wpm, अंग्रेजी 30 wpm)' 
-                : '160 Qs • 200 Marks • CS Core 80 Qs (100 M) + Typing Test (Hindi 25 wpm / English 30 wpm)'}
+                ? '160 प्रश्न • 200 अंक • कंप्यूटर विज्ञान (AI/IoT/DBMS) + टंकण परीक्षा (हिन्दी 25 wpm, अंग्रेजी 30 wpm)' 
+                : '160 Qs • 200 Marks • CS Core (AI/IoT/DBMS) + Typing Test (Hindi 25 wpm / English 30 wpm)'}
             </p>
             <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-cyan-400 font-semibold">
               <span>{language === 'hi' ? 'कंप्यूटर मॉड्यूल खोलें' : 'Open Computer Hub'}</span>
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
+            </div>
+          </div>
+
+          {/* Current Affairs 2026 Card */}
+          <div 
+            onClick={() => onNavigate('current-affairs')}
+            className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
+          >
+            <div className="flex items-center justify-between mb-3">
+              <div className="p-3 rounded-xl bg-sky-500/10 text-sky-400 group-hover:bg-sky-600 group-hover:text-white transition">
+                <Newspaper className="w-6 h-6" />
+              </div>
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                Dec 2026 Updated
+              </span>
+            </div>
+            <h3 className="text-lg font-bold text-white group-hover:text-sky-400 transition">
+              {language === 'hi' ? 'समसामयिकी व उ.प्र. विशेष बुलेटिन' : 'Current Affairs & UP Bulletin'}
+            </h3>
+            <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              {language === 'hi' 
+                ? 'सौज झील (रामसर साइट), STPI बरेली, 4 लिंक एक्सप्रेसवे, OTR नियम एवं दैनिक पुलिस करंट अफेयर्स क्विज।' 
+                : 'Sauj Jheel Ramsar Site, STPI Bareilly, Link Expressways, BNS Forensics & Daily Recall Cards.'}
+            </p>
+            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-sky-400 font-semibold">
+              <span>{language === 'hi' ? 'करंट अफेयर्स पढ़ें' : 'Read Current Affairs'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
             </div>
           </div>
@@ -323,46 +385,19 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <Activity className="w-6 h-6" />
               </div>
               <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
-                2,430 Posts (Technical)
+                {radioDataRaw.vacancies.toLocaleString('en-IN')} Posts ({radioDataRaw.status})
               </span>
             </div>
             <h3 className="text-lg font-bold text-white group-hover:text-purple-400 transition">
-              {language === 'hi' ? 'रेडियो पुलिस (प्रधान/सहायक परिचालक)' : 'Radio Police Technical Cadre'}
+              {language === 'hi' ? 'रेडियो पुलिस एवं लिपिक संवर्ग' : 'Radio Police & Ministerial Archives'}
             </h3>
             <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
               {language === 'hi' 
-                ? '160 प्रश्न • 400 अंक • 150 मिनट • भौतिकी व दूरसंचार विशेष • न्यूनतम 50% विषयवार अर्हता' 
-                : '160 Qs • 400 Marks • 150 Mins • Physics & Electronics Specialization • 50% Sectional Cutoff'}
+                ? `रेडियो (${radioDataRaw.vacancies}) एवं लिपिक ASI (${ministerialDataRaw.vacancies}) अंतिम परिणाम पूर्ण • आगामी संदर्भ व मॉक टेस्ट उपलब्ध` 
+                : `Radio (${radioDataRaw.vacancies}) & ASI (${ministerialDataRaw.vacancies}) Completed • Patterns & Mocks Available`}
             </p>
             <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-purple-400 font-semibold">
               <span>{language === 'hi' ? 'रेडियो मॉड्यूल खोलें' : 'Open Radio Hub'}</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
-            </div>
-          </div>
-
-          {/* Ministerial Clerical Card */}
-          <div 
-            onClick={() => onNavigate('ministerial')}
-            className="p-5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-rose-500/50 cursor-pointer transition transform hover:-translate-y-1 shadow-lg group"
-          >
-            <div className="flex items-center justify-between mb-3">
-              <div className="p-3 rounded-xl bg-rose-500/10 text-rose-400 group-hover:bg-rose-600 group-hover:text-white transition">
-                <Keyboard className="w-6 h-6" />
-              </div>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30">
-                921 Posts (ASI Clerk/Accts)
-              </span>
-            </div>
-            <h3 className="text-lg font-bold text-white group-hover:text-rose-400 transition">
-              {language === 'hi' ? 'पुलिस एएसआई लिपिक / लेखा संवर्ग' : 'Police ASI Ministerial & Clerk'}
-            </h3>
-            <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
-              {language === 'hi' 
-                ? '200 प्रश्न • 400 अंक • हिन्दी + कंप्यूटर + सामान्य ज्ञान + टंकण परीक्षा (हिन्दी इनस्क्रिप्ट 25 wpm)' 
-                : '200 Qs • 400 Marks • Hindi + Computer + GK + Speed Typing Test (Hindi 25 wpm)'}
-            </p>
-            <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-rose-400 font-semibold">
-              <span>{language === 'hi' ? 'लिपिक मॉड्यूल खोलें' : 'Open Ministerial Hub'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
             </div>
           </div>
@@ -377,7 +412,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <Scale className="w-6 h-6" />
               </div>
               <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
-                Essential for SI
+                SI 2026 Core
               </span>
             </div>
             <h3 className="text-lg font-bold text-white group-hover:text-emerald-400 transition">

@@ -16,7 +16,9 @@ import {
 } from 'lucide-react';
 import { ViewType } from '../common/Sidebar';
 import { Breadcrumb } from '../common/Breadcrumb';
+import constable2026DataRaw from '../../data/recruitments/constable-2026.json';
 import constableDataRaw from '../../data/recruitments/constable-2025.json';
+import si2026DataRaw from '../../data/recruitments/si-2026.json';
 import siDataRaw from '../../data/recruitments/si-2025.json';
 import computerDataRaw from '../../data/recruitments/computer-operator.json';
 import radioDataRaw from '../../data/recruitments/radio-police.json';
@@ -38,17 +40,19 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
   selectedPostKey
 }) => {
   const recruitments: RecruitmentData[] = [
+    constable2026DataRaw as unknown as RecruitmentData,
+    si2026DataRaw as unknown as RecruitmentData,
     constableDataRaw as unknown as RecruitmentData,
-    siDataRaw as unknown as RecruitmentData,
+    jailDataRaw as unknown as RecruitmentData,
     computerDataRaw as unknown as RecruitmentData,
+    driverDataRaw as unknown as RecruitmentData,
+    siDataRaw as unknown as RecruitmentData,
     radioDataRaw as unknown as RecruitmentData,
     ministerialDataRaw as unknown as RecruitmentData,
-    jailDataRaw as unknown as RecruitmentData,
-    fireDataRaw as unknown as RecruitmentData,
-    driverDataRaw as unknown as RecruitmentData
+    fireDataRaw as unknown as RecruitmentData
   ];
 
-  const [activePostId, setActivePostId] = useState<string>(selectedPostKey || 'UPPRPB-CONSTABLE-2025');
+  const [activePostId, setActivePostId] = useState<string>(selectedPostKey || 'UPPRPB-CONSTABLE-2026');
   const [filterStatus, setFilterStatus] = useState<string>('all');
   const [isGridView, setIsGridView] = useState(false);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -57,7 +61,21 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
   const tabsRef = useRef<HTMLDivElement>(null);
   const selectedTabRef = useRef<HTMLButtonElement>(null);
 
-  const currentRecruitment = recruitments.find(r => r.id === activePostId || r.postKey === activePostId) || recruitments[0];
+  const filteredRecruitments = recruitments.filter(r => {
+    if (filterStatus === 'active') {
+      return !['UPCOMING', 'COMPLETED'].includes(r.status);
+    }
+    if (filterStatus === 'upcoming') {
+      return r.status === 'UPCOMING';
+    }
+    if (filterStatus === 'completed') {
+      return r.status === 'COMPLETED' || r.status === 'FINAL RESULT';
+    }
+    return true;
+  });
+
+  const displayList = filteredRecruitments.length > 0 ? filteredRecruitments : recruitments;
+  const currentRecruitment = displayList.find(r => r.id === activePostId || r.postKey === activePostId) || displayList[0];
 
   const checkScroll = () => {
     if (tabsRef.current) {
@@ -98,6 +116,10 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
         return 'bg-blue-500/20 text-blue-300 border-blue-500/40';
       case 'APPLICATION OPEN':
         return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
+      case 'FINAL RESULT':
+        return 'bg-sky-500/20 text-sky-300 border-sky-500/40';
+      case 'COMPLETED':
+        return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';
       case 'UPCOMING':
         return 'bg-purple-500/20 text-purple-300 border-purple-500/40';
       default:
@@ -126,8 +148,8 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 mt-1">
             {language === 'hi' 
-              ? 'आधिकारिक सेवा नियमावली व विज्ञापन संख्या अनुसार 8 अलग-अलग संवर्गों का विस्तृत विवरण' 
-              : 'Official post-specific eligibility, examination rules, physical standards, and timelines'}
+              ? `आधिकारिक सेवा नियमावली व विज्ञापन संख्या अनुसार ${recruitments.length} भर्ती चक्रों का अद्यतन विवरण` 
+              : `Official post-specific eligibility, examination rules, physical standards & timelines (${recruitments.length} tracked cycles)`}
           </p>
         </div>
 
@@ -139,7 +161,8 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
             className="bg-slate-800 border border-slate-700 text-xs text-slate-200 rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-amber-500 cursor-pointer"
           >
             <option value="all">{language === 'hi' ? 'सभी स्थितियां (All Status)' : 'All Statuses'}</option>
-            <option value="active">{language === 'hi' ? 'सक्रिय प्रक्रिया (Active)' : 'Active Stages'}</option>
+            <option value="active">{language === 'hi' ? 'सक्रिय प्रक्रिया (Active)' : 'Active / Open Stages'}</option>
+            <option value="completed">{language === 'hi' ? 'परिणाम घोषित / पूर्ण' : 'Result Out / Completed'}</option>
             <option value="upcoming">{language === 'hi' ? 'आगामी (Upcoming)' : 'Upcoming Recruitments'}</option>
           </select>
         </div>
@@ -150,7 +173,7 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
         <div className="flex items-center justify-between text-xs text-slate-400 px-1">
           <div className="flex items-center space-x-2">
             <span className="font-bold text-slate-200">
-              {language === 'hi' ? 'संवर्ग चयन (8 पद):' : 'Select Cadre (8 Posts):'}
+              {language === 'hi' ? `संवर्ग चयन (${displayList.length} चक्र):` : `Select Cadre (${displayList.length} Cycles):`}
             </span>
             <span className="hidden sm:inline text-slate-400 text-[11px]">
               {language === 'hi' ? '• माउस व्हील या बाण (< >) से स्क्रोल करें' : '• Scroll with mouse wheel or arrows (< >)'}
@@ -161,7 +184,7 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
             <button
               onClick={() => setIsGridView(prev => !prev)}
               className="flex items-center space-x-1.5 px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition text-xs font-semibold cursor-pointer"
-              title={isGridView ? 'Switch to horizontal scroll view' : 'Show all 8 cadres in a grid'}
+              title={isGridView ? 'Switch to horizontal scroll view' : 'Show all cadres in a grid'}
             >
               {isGridView ? (
                 <>
@@ -171,7 +194,7 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
               ) : (
                 <>
                   <LayoutGrid className="w-3.5 h-3.5 text-amber-400" />
-                  <span>{language === 'hi' ? 'ग्रिड में सभी 8 देखें' : 'View All 8 (Grid)'}</span>
+                  <span>{language === 'hi' ? `ग्रिड में सभी ${displayList.length} देखें` : `View All ${displayList.length} (Grid)`}</span>
                 </>
               )}
             </button>
@@ -216,7 +239,7 @@ export const RecruitmentsView: React.FC<RecruitmentsViewProps> = ({
                 : "flex space-x-2.5 overflow-x-auto pb-2.5 scroll-smooth scrollable-tabs px-1"
             }
           >
-            {recruitments.map((r) => {
+            {displayList.map((r) => {
               const isSelected = r.id === currentRecruitment.id;
               return (
                 <button

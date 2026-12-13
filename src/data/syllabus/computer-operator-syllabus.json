@@ -1,7 +1,7 @@
 {
-  "exam": "UP Police Computer Operator Grade-A & Programmer Grade-2",
-  "examHi": "उत्तर प्रदेश पुलिस कंप्यूटर ऑपरेटर ग्रेड-ए एवं प्रोग्रामर",
-  "officialReference": "UPPRPB Computer Cadre Official Syllabus",
+  "exam": "UP Police Computer Operator Grade-A (Advt. 21/2025)",
+  "examHi": "उत्तर प्रदेश पुलिस कंप्यूटर ऑपरेटर ग्रेड-ए (विज्ञापन 21/2025)",
+  "officialReference": "UPPRPB Advt. No. PRPB-B (Computer Operator Grade-A)-21/2025 Syllabus",
   "totalSections": 4,
   "totalMarks": 200,
   "subjects": [
@@ -84,6 +84,12 @@
               "id": "cs-data-structures",
               "name": "Data Structures (Arrays, Stacks, Queues, Trees) & OOP Concepts",
               "nameHi": "डेटा स्ट्रक्चर्स (ऐरे, स्टैक, क्यू) एवं ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग (OOPs)",
+              "importance": "high"
+            },
+            {
+              "id": "cs-emerging-tech",
+              "name": "Emerging Technologies: Artificial Intelligence (AI), Big Data, Cloud Computing, IoT & E-Governance",
+              "nameHi": "उभरती तकनीकें: आर्टिफिशियल इंटेलिजेंस (AI), बिग डेटा, क्लाउड कंप्यूटिंग, IoT एवं ई-गवर्नेंस",
               "importance": "high"
             }
           ]
